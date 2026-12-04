@@ -1,13 +1,16 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T21:25:28.089157+00:00",
+    "generated_at": "2026-12-04T00:58:51.206456+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 123
+      "views": 131
+    },
+    "/01423036-11a1-43d3-8754-1c39b6066bca/": {
+      "views": 1
     },
     "/04bc5941-892d-41a6-becd-e2ac726ab786/": {
       "views": 2
@@ -37,7 +40,7 @@
       "views": 2
     },
     "/action-indicators/": {
-      "views": 2
+      "views": 1
     },
     "/adult-learners/": {
       "views": 1
@@ -49,9 +52,6 @@
       "views": 1
     },
     "/ai-literacy/": {
-      "views": 1
-    },
-    "/ai-quality-management/": {
       "views": 1
     },
     "/ai-risk-self-assessment/": {
@@ -124,7 +124,7 @@
       "views": 1
     },
     "/ai/ai-slop-human-responsibility/": {
-      "views": 2
+      "views": 1
     },
     "/ai/ai-slop-taste-editor/": {
       "views": 1
@@ -172,6 +172,9 @@
       "views": 1
     },
     "/ai/device-sovereignty/": {
+      "views": 1
+    },
+    "/ai/finetuning/": {
       "views": 1
     },
     "/ai/from-prompt-to-graph-engineering/": {
@@ -250,7 +253,7 @@
       "views": 1
     },
     "/ai/vibe-coding-to-spec-coding/": {
-      "views": 1
+      "views": 2
     },
     "/ai/why-ai-managed-wiki-rots/": {
       "views": 2
@@ -274,7 +277,7 @@
       "views": 2
     },
     "/college-consulting/": {
-      "views": 7
+      "views": 6
     },
     "/college-reviews/": {
       "views": 4
@@ -310,7 +313,7 @@
       "views": 1
     },
     "/dev/marp-editor/devlog-1/": {
-      "views": 4
+      "views": 3
     },
     "/dev/marp-editor/devlog-2/": {
       "views": 1
@@ -339,6 +342,9 @@
     "/digital-garden-concept/": {
       "views": 2
     },
+    "/education/2026-06-23-adiga-check-routine/": {
+      "views": 1
+    },
     "/education/2026-university-innovation-support-plan/": {
       "views": 2
     },
@@ -355,6 +361,9 @@
       "views": 1
     },
     "/education/anchor-growth-engine-budget/": {
+      "views": 1
+    },
+    "/education/anchor-model-transfer-conditions/": {
       "views": 1
     },
     "/education/anchor-shared-university-operating-model/": {
@@ -382,10 +391,10 @@
       "views": 1
     },
     "/education/cybersecurity-ai-assessment-governance/": {
-      "views": 4
+      "views": 2
     },
     "/education/daegu-health-glocal-care/": {
-      "views": 3
+      "views": 5
     },
     "/education/digital-sprout-performance-data-governance/": {
       "views": 1
@@ -424,7 +433,7 @@
       "views": 2
     },
     "/education/inhatc-anchor-lifelong-platform/": {
-      "views": 1
+      "views": 2
     },
     "/education/job-competency/": {
       "views": 1
@@ -594,9 +603,6 @@
     "/generative-ai-privacy-protection/": {
       "views": 1
     },
-    "/glocal-university-30/": {
-      "views": 1
-    },
     "/graduate-pathway-tracking/": {
       "views": 1
     },
@@ -621,9 +627,6 @@
     "/industry-academic-cooperation/": {
       "views": 1
     },
-    "/industry-university-matching/": {
-      "views": 1
-    },
     "/integrated-admission/": {
       "views": 1
     },
@@ -631,9 +634,6 @@
       "views": 1
     },
     "/investing/2026-03-06-us/": {
-      "views": 1
-    },
-    "/investing/2026-04-06-korea/": {
       "views": 1
     },
     "/investing/2026-06-12-us/": {
@@ -666,9 +666,6 @@
     "/investing/2026-10-26-us/": {
       "views": 1
     },
-    "/investing/2026-10-27-korea/": {
-      "views": 1
-    },
     "/investing/2026-10-28-korea/": {
       "views": 1
     },
@@ -688,7 +685,7 @@
       "views": 1
     },
     "/investing/2026-11-02-us/": {
-      "views": 4
+      "views": 3
     },
     "/investing/2026-11-03-korea/": {
       "views": 1
@@ -768,12 +765,6 @@
     "/kmedi/": {
       "views": 1
     },
-    "/knowledge-base/": {
-      "views": 1
-    },
-    "/lifelong-education/": {
-      "views": 1
-    },
     "/llm-wiki/": {
       "views": 1
     },
@@ -816,12 +807,6 @@
     "/overseas-employment/": {
       "views": 2
     },
-    "/performance-feedback-loop/": {
-      "views": 1
-    },
-    "/performance-indexing/": {
-      "views": 1
-    },
     "/prompt-injection/": {
       "views": 1
     },
@@ -850,9 +835,12 @@
       "views": 1
     },
     "/running/2026-06-17-transjeju-60k-gpx-analysis/": {
-      "views": 2
+      "views": 3
     },
     "/running/2026-06-17-transjeju-60k-training-plan/": {
+      "views": 1
+    },
+    "/running/러닝-훈련-로그/": {
       "views": 1
     },
     "/runtime-telemetry/": {
@@ -936,6 +924,9 @@
     "/tags/ax대학원/": {
       "views": 1
     },
+    "/tags/b2b/": {
+      "views": 1
+    },
     "/tags/carbon-emissions/": {
       "views": 1
     },
@@ -993,6 +984,9 @@
     "/tags/garry-tan/": {
       "views": 2
     },
+    "/tags/geminirobotics2/": {
+      "views": 1
+    },
     "/tags/gou컨소시엄/": {
       "views": 1
     },
@@ -1017,10 +1011,10 @@
     "/tags/knowledge-ecosystem/": {
       "views": 1
     },
-    "/tags/koreatech/": {
+    "/tags/k연어/": {
       "views": 1
     },
-    "/tags/k연어/": {
+    "/tags/linc3-0/": {
       "views": 1
     },
     "/tags/low-altitude-economy/": {
@@ -1028,9 +1022,6 @@
     },
     "/tags/markdown-hangul/": {
       "views": 3
-    },
-    "/tags/monitoring/": {
-      "views": 1
     },
     "/tags/oecd교육지표/": {
       "views": 1
@@ -1098,6 +1089,9 @@
     "/tags/국제공동연구/": {
       "views": 1
     },
+    "/tags/금융교육/": {
+      "views": 1
+    },
     "/tags/나노디그리/": {
       "views": 1
     },
@@ -1123,9 +1117,6 @@
       "views": 1
     },
     "/tags/바이오인재/": {
-      "views": 1
-    },
-    "/tags/사무직/": {
       "views": 1
     },
     "/tags/서울대10개만들기/": {
@@ -1159,9 +1150,6 @@
       "views": 1
     },
     "/tags/정보보호/": {
-      "views": 1
-    },
-    "/tags/지식관리/": {
       "views": 1
     },
     "/tags/직무역량/": {
@@ -1273,7 +1261,7 @@
       "views": 1
     },
     "/theory/solar-107b/": {
-      "views": 5
+      "views": 3
     },
     "/theory/theory/": {
       "views": 2
