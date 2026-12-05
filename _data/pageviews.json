@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T00:58:51.206456+00:00",
+    "generated_at": "2026-12-05T07:32:49.653332+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 131
+      "views": 135
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
-      "views": 1
+      "views": 2
     },
     "/04bc5941-892d-41a6-becd-e2ac726ab786/": {
       "views": 2
@@ -42,16 +42,10 @@
     "/action-indicators/": {
       "views": 1
     },
-    "/adult-learners/": {
-      "views": 1
-    },
     "/agentic-ai/": {
       "views": 1
     },
     "/ai-governance/": {
-      "views": 1
-    },
-    "/ai-literacy/": {
       "views": 1
     },
     "/ai-risk-self-assessment/": {
@@ -264,9 +258,6 @@
     "/ai/work-to-tool-ai-coding/": {
       "views": 1
     },
-    "/anchor-policy/": {
-      "views": 1
-    },
     "/backlink/": {
       "views": 1
     },
@@ -284,9 +275,6 @@
     },
     "/company-project-based-learning/": {
       "views": 3
-    },
-    "/concept-note/": {
-      "views": 1
     },
     "/csat-minimum/": {
       "views": 1
@@ -340,7 +328,7 @@
       "views": 1
     },
     "/digital-garden-concept/": {
-      "views": 2
+      "views": 1
     },
     "/education/2026-06-23-adiga-check-routine/": {
       "views": 1
@@ -358,6 +346,9 @@
       "views": 2
     },
     "/education/ai-teacher-training-transfer-design/": {
+      "views": 1
+    },
+    "/education/ai-university-cooperation-operating-rules/": {
       "views": 1
     },
     "/education/anchor-growth-engine-budget/": {
@@ -412,21 +403,24 @@
       "views": 1
     },
     "/education/first-career-project-budget/": {
-      "views": 6
+      "views": 8
     },
     "/education/global-faculty-joint-appointment/": {
       "views": 4
     },
     "/education/glocal30-junior-college-track-2026/": {
-      "views": 1
+      "views": 2
     },
     "/education/gou-consortium-shared-university/": {
       "views": 1
     },
     "/education/gwangju-anchor-incentive-allocation/": {
-      "views": 3
+      "views": 1
     },
     "/education/gyeongnam-lifelong-education-hub/": {
+      "views": 1
+    },
+    "/education/hanbat-ai-design-center-strategy/": {
       "views": 1
     },
     "/education/high-school-university-learning-continuity/": {
@@ -505,6 +499,9 @@
       "views": 1
     },
     "/education/university-ai-ethics-operating-model/": {
+      "views": 1
+    },
+    "/education/university-ai-subscription-learning-design/": {
       "views": 1
     },
     "/education/university-flexibility-learning-evidence/": {
@@ -595,7 +592,7 @@
       "views": 1
     },
     "/g7-gx-industry-axis/": {
-      "views": 3
+      "views": 4
     },
     "/gaia/": {
       "views": 1
@@ -616,15 +613,9 @@
       "views": 1
     },
     "/gyeonggi-rise/": {
-      "views": 2
+      "views": 3
     },
     "/healthcare-departments/": {
-      "views": 1
-    },
-    "/human-in-the-loop/": {
-      "views": 1
-    },
-    "/industry-academic-cooperation/": {
       "views": 1
     },
     "/integrated-admission/": {
@@ -775,7 +766,7 @@
       "views": 2
     },
     "/macos/pip_install/": {
-      "views": 10
+      "views": 8
     },
     "/macos/tidal-dl/": {
       "views": 2
@@ -793,6 +784,66 @@
       "views": 1
     },
     "/northern-gyeonggi-growth-hub/": {
+      "views": 1
+    },
+    "/notes/ai-에이전트/": {
+      "views": 1
+    },
+    "/notes/ai-코딩/": {
+      "views": 1
+    },
+    "/notes/pbl/": {
+      "views": 2
+    },
+    "/notes/강의계획서/": {
+      "views": 1
+    },
+    "/notes/교육과정-운영모델/": {
+      "views": 1
+    },
+    "/notes/그라운딩/": {
+      "views": 1
+    },
+    "/notes/보건계열-특성화/": {
+      "views": 1
+    },
+    "/notes/인재양성-운영체계/": {
+      "views": 1
+    },
+    "/notes/직무역량-지도/": {
+      "views": 1
+    },
+    "/notes/창업휴학/": {
+      "views": 2
+    },
+    "/notes/취업지원/": {
+      "views": 1
+    },
+    "/notes/케이무크/": {
+      "views": 1
+    },
+    "/notes/평가-공정성/": {
+      "views": 1
+    },
+    "/notes/피지컬-ai/": {
+      "views": 1
+    },
+    "/notes/학문적-진실성/": {
+      "views": 1
+    },
+    "/notes/학생-데이터-이동권/": {
+      "views": 1
+    },
+    "/notes/학생창업/": {
+      "views": 1
+    },
+    "/notes/학습경험기록/": {
+      "views": 1
+    },
+    "/notes/현장기반-학습/": {
+      "views": 1
+    },
+    "/notes/혼합학습/": {
       "views": 1
     },
     "/obsidian/": {
@@ -813,9 +864,6 @@
     "/rag/": {
       "views": 1
     },
-    "/regional-industry-academic-network/": {
-      "views": 1
-    },
     "/regional-settlement/": {
       "views": 1
     },
@@ -823,9 +871,6 @@
       "views": 1
     },
     "/rise-performance-evaluation/": {
-      "views": 1
-    },
-    "/rise-performance-indicators/": {
       "views": 1
     },
     "/rise/": {
@@ -862,13 +907,16 @@
       "views": 3
     },
     "/tags/": {
-      "views": 3
+      "views": 2
+    },
+    "/tags/5극3특/": {
+      "views": 1
     },
     "/tags/ai-dx/": {
       "views": 1
     },
     "/tags/ai/": {
-      "views": 6
+      "views": 5
     },
     "/tags/aid전환/": {
       "views": 1
@@ -979,6 +1027,9 @@
       "views": 1
     },
     "/tags/g-lamp/": {
+      "views": 1
+    },
+    "/tags/g7/": {
       "views": 1
     },
     "/tags/garry-tan/": {
@@ -1261,7 +1312,7 @@
       "views": 1
     },
     "/theory/solar-107b/": {
-      "views": 3
+      "views": 1
     },
     "/theory/theory/": {
       "views": 2
@@ -1270,7 +1321,7 @@
       "views": 2
     },
     "/theory/zpd/": {
-      "views": 3
+      "views": 2
     },
     "/welcome-to-ai/": {
       "views": 2
