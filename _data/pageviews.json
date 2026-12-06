@@ -1,18 +1,15 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T07:32:49.653332+00:00",
+    "generated_at": "2026-12-06T07:19:54.504793+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 135
+      "views": 129
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
-      "views": 2
-    },
-    "/04bc5941-892d-41a6-becd-e2ac726ab786/": {
       "views": 2
     },
     "/09d90ebf-3095-473e-9e69-eb51cade9aca/": {
@@ -38,9 +35,6 @@
     },
     "/about/": {
       "views": 2
-    },
-    "/action-indicators/": {
-      "views": 1
     },
     "/agentic-ai/": {
       "views": 1
@@ -268,10 +262,10 @@
       "views": 2
     },
     "/college-consulting/": {
-      "views": 6
+      "views": 5
     },
     "/college-reviews/": {
-      "views": 4
+      "views": 3
     },
     "/company-project-based-learning/": {
       "views": 3
@@ -367,7 +361,7 @@
       "views": 1
     },
     "/education/changwon-ipms-data-governance-2026/": {
-      "views": 2
+      "views": 1
     },
     "/education/changwon-university-issues-2026/": {
       "views": 1
@@ -396,14 +390,14 @@
     "/education/education-finance-future-fund/": {
       "views": 2
     },
-    "/education/education-innovation-regional-pathways/": {
-      "views": 2
-    },
     "/education/education-oda-local-ownership/": {
       "views": 1
     },
     "/education/first-career-project-budget/": {
-      "views": 8
+      "views": 5
+    },
+    "/education/glamp-research-hub-operating-model/": {
+      "views": 1
     },
     "/education/global-faculty-joint-appointment/": {
       "views": 4
@@ -412,9 +406,6 @@
       "views": 2
     },
     "/education/gou-consortium-shared-university/": {
-      "views": 1
-    },
-    "/education/gwangju-anchor-incentive-allocation/": {
       "views": 1
     },
     "/education/gyeongnam-lifelong-education-hub/": {
@@ -450,7 +441,7 @@
     "/education/migrant-student-visa-pathway/": {
       "views": 1
     },
-    "/education/mokwon-print-market-curriculum-2026/": {
+    "/education/national-university-block-funding-decisions/": {
       "views": 1
     },
     "/education/national-university-gender-equity-governance/": {
@@ -469,7 +460,7 @@
       "views": 1
     },
     "/education/rise-kpi-autonomy-university-strategy/": {
-      "views": 2
+      "views": 1
     },
     "/education/robot-mobility-curriculum-consulting/": {
       "views": 2
@@ -496,7 +487,7 @@
       "views": 2
     },
     "/education/student-startup-revenue-governance/": {
-      "views": 1
+      "views": 2
     },
     "/education/university-ai-ethics-operating-model/": {
       "views": 1
@@ -604,7 +595,7 @@
       "views": 1
     },
     "/graph/": {
-      "views": 5
+      "views": 4
     },
     "/gyeongbuk-robot-specialization-university/": {
       "views": 1
@@ -726,10 +717,16 @@
     "/investing/2026-11-16-korea/": {
       "views": 2
     },
+    "/investing/2026-11-24-us/": {
+      "views": 1
+    },
     "/investing/2026-11-25-us/": {
       "views": 1
     },
     "/investing/2026-11-26-korea/": {
+      "views": 2
+    },
+    "/investing/2026-11-30-us/": {
       "views": 1
     },
     "/investing/csi300/": {
@@ -808,10 +805,10 @@
       "views": 1
     },
     "/notes/인재양성-운영체계/": {
-      "views": 1
+      "views": 2
     },
     "/notes/직무역량-지도/": {
-      "views": 1
+      "views": 2
     },
     "/notes/창업휴학/": {
       "views": 2
@@ -820,7 +817,7 @@
       "views": 1
     },
     "/notes/케이무크/": {
-      "views": 1
+      "views": 2
     },
     "/notes/평가-공정성/": {
       "views": 1
@@ -829,7 +826,7 @@
       "views": 1
     },
     "/notes/학문적-진실성/": {
-      "views": 1
+      "views": 2
     },
     "/notes/학생-데이터-이동권/": {
       "views": 1
@@ -880,7 +877,7 @@
       "views": 1
     },
     "/running/2026-06-17-transjeju-60k-gpx-analysis/": {
-      "views": 3
+      "views": 2
     },
     "/running/2026-06-17-transjeju-60k-training-plan/": {
       "views": 1
@@ -967,7 +964,7 @@
       "views": 1
     },
     "/tags/ax교육/": {
-      "views": 2
+      "views": 1
     },
     "/tags/ax대학원/": {
       "views": 1
