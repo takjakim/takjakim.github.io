@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T07:19:54.504793+00:00",
+    "generated_at": "2026-12-07T07:54:50.658141+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 129
+      "views": 135
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -17,9 +17,6 @@
     },
     "/1f8bfe38-d924-4bd5-abc6-6cb2eee320f6/": {
       "views": 1
-    },
-    "/1fb4e4fc-2ca1-479a-98cc-6a6c18e2158b/": {
-      "views": 2
     },
     "/24ed963a-83d3-4c33-9cfe-a65bac35a8e0/": {
       "views": 1
@@ -36,9 +33,6 @@
     "/about/": {
       "views": 2
     },
-    "/agentic-ai/": {
-      "views": 1
-    },
     "/ai-governance/": {
       "views": 1
     },
@@ -52,9 +46,6 @@
       "views": 1
     },
     "/ai/": {
-      "views": 1
-    },
-    "/ai/accio-work-trade-agent/": {
       "views": 1
     },
     "/ai/agentic-ai-governance-runtime-control/": {
@@ -72,14 +63,8 @@
     "/ai/ai-agent-stop-conditions/": {
       "views": 1
     },
-    "/ai/ai-agents-have-taste/": {
-      "views": 1
-    },
     "/ai/ai-consulting-deployment/": {
       "views": 3
-    },
-    "/ai/ai-data-center/": {
-      "views": 1
     },
     "/ai/ai-fermat-math-understanding/": {
       "views": 1
@@ -105,9 +90,6 @@
     "/ai/ai-productivity-conference-synthesis/": {
       "views": 5
     },
-    "/ai/ai-productivity-governance-keynote/": {
-      "views": 1
-    },
     "/ai/ai-research-university-performance/": {
       "views": 1
     },
@@ -118,33 +100,24 @@
       "views": 1
     },
     "/ai/ai-took-easy-work-first/": {
-      "views": 2
+      "views": 1
     },
     "/ai/ai-tutor/": {
       "views": 1
     },
     "/ai/ai-wealth-musk-anthropic-public-benefit/": {
-      "views": 2
+      "views": 1
     },
     "/ai/ai-workstation-finetuning-mac-studio-dgx-spark-ryzen-ai-max/": {
       "views": 1
     },
-    "/ai/ai-workstation/": {
-      "views": 1
-    },
     "/ai/apple-memory-exit-strategy-nasdaq-memory-selloff/": {
-      "views": 1
-    },
-    "/ai/apple-price-increase-device-sovereignty/": {
       "views": 1
     },
     "/ai/big-data-ai-world-2026-agent-operations/": {
       "views": 1
     },
     "/ai/chatbot-to-judgment-api-jev/": {
-      "views": 1
-    },
-    "/ai/chatgpt-astra-office-work/": {
       "views": 1
     },
     "/ai/chatgpt-desktop-codex-work-os/": {
@@ -181,13 +154,13 @@
       "views": 2
     },
     "/ai/heyling-day2/": {
-      "views": 2
+      "views": 1
     },
     "/ai/hyundai-autonomous-data-flywheel/": {
       "views": 2
     },
     "/ai/hyundai-ax-proper-ai-use/": {
-      "views": 3
+      "views": 2
     },
     "/ai/karpathy-llm-wiki-digital-garden/": {
       "views": 2
@@ -262,7 +235,7 @@
       "views": 2
     },
     "/college-consulting/": {
-      "views": 5
+      "views": 6
     },
     "/college-reviews/": {
       "views": 3
@@ -270,11 +243,8 @@
     "/company-project-based-learning/": {
       "views": 3
     },
-    "/csat-minimum/": {
-      "views": 1
-    },
     "/daegu-haany-university-kmedi-2026/": {
-      "views": 2
+      "views": 1
     },
     "/dev/claude-code-team-dashboard/": {
       "views": 1
@@ -331,163 +301,529 @@
       "views": 2
     },
     "/education/academic-outcomes-ownership-governance/": {
-      "views": 2
+      "views": 3
+    },
+    "/education/admissions-platform-governance-2026/": {
+      "views": 1
+    },
+    "/education/advanced-training-learning-evidence/": {
+      "views": 1
+    },
+    "/education/ai-academic-books-voucher-2026/": {
+      "views": 1
     },
     "/education/ai-bootcamp-matchingday-operating-model/": {
       "views": 1
     },
     "/education/ai-bootcamp-team-individual-evidence/": {
-      "views": 2
+      "views": 3
     },
-    "/education/ai-teacher-training-transfer-design/": {
+    "/education/ai-centered-university-ax-operating-model/": {
       "views": 1
     },
+    "/education/ai-convergence-talent/": {
+      "views": 1
+    },
+    "/education/ai-curriculum-industry-forum/": {
+      "views": 1
+    },
+    "/education/ai-dx-vocational-college-checklist/": {
+      "views": 1
+    },
+    "/education/ai-education/": {
+      "views": 1
+    },
+    "/education/ai-microdegree-digital-badge-university-strategy-2026/": {
+      "views": 1
+    },
+    "/education/ai-teacher-training-transfer-design/": {
+      "views": 2
+    },
     "/education/ai-university-cooperation-operating-rules/": {
+      "views": 2
+    },
+    "/education/ajou-defense-physical-ai-hub/": {
+      "views": 1
+    },
+    "/education/anchor-decree-regulation-feedback/": {
+      "views": 1
+    },
+    "/education/anchor-forest-regional-talent-strategy/": {
       "views": 1
     },
     "/education/anchor-growth-engine-budget/": {
       "views": 1
     },
+    "/education/anchor-growth-engine-talent/": {
+      "views": 1
+    },
     "/education/anchor-model-transfer-conditions/": {
+      "views": 2
+    },
+    "/education/anchor-performance-budget-2026/": {
+      "views": 1
+    },
+    "/education/anchor-regulation-operating-model/": {
       "views": 1
     },
     "/education/anchor-shared-university-operating-model/": {
-      "views": 2
+      "views": 3
+    },
+    "/education/anchor-superregional-talent-2026/": {
+      "views": 1
     },
     "/education/apec-ai-policy-transfer-university/": {
-      "views": 2
+      "views": 3
+    },
+    "/education/arwu-award-research-governance/": {
+      "views": 1
     },
     "/education/basic-education-statistics-university-structure/": {
+      "views": 2
+    },
+    "/education/bio-bootcamp-gmp-assessment/": {
+      "views": 1
+    },
+    "/education/bootcamp-roundup-curriculum-feedback/": {
+      "views": 1
+    },
+    "/education/buk-anchor-superregional-university-2026/": {
+      "views": 1
+    },
+    "/education/busan-anchor-maritime-talent-2026/": {
+      "views": 1
+    },
+    "/education/busan-anchor-open-uic/": {
+      "views": 1
+    },
+    "/education/busan-anchor-youth-retention/": {
+      "views": 1
+    },
+    "/education/busan-hanwha-contract-degree/": {
+      "views": 1
+    },
+    "/education/central-asia-education-cooperation-operating-model/": {
       "views": 1
     },
     "/education/changwon-ipms-data-governance-2026/": {
-      "views": 1
+      "views": 2
     },
     "/education/changwon-university-issues-2026/": {
-      "views": 1
+      "views": 2
     },
     "/education/chungbuk-anchor-settlement-ecosystem/": {
+      "views": 2
+    },
+    "/education/chungbuk-rise-startup-camp-operating-model/": {
+      "views": 1
+    },
+    "/education/chungnam-anchor-operating-model/": {
+      "views": 1
+    },
+    "/education/chunhae-yoga-degree-wellness-strategy/": {
       "views": 1
     },
     "/education/closed-school-regional-learning-hub/": {
+      "views": 2
+    },
+    "/education/cnu-kongju-integration-governance/": {
       "views": 1
     },
     "/education/contract-department-regional-growth-engine/": {
       "views": 1
     },
+    "/education/curriculum-portfolio/": {
+      "views": 1
+    },
+    "/education/cyber-university-governance/": {
+      "views": 1
+    },
     "/education/cybersecurity-ai-assessment-governance/": {
-      "views": 2
+      "views": 3
     },
     "/education/daegu-health-glocal-care/": {
       "views": 5
     },
+    "/education/daelim-anchor-recruit-operating-model/": {
+      "views": 1
+    },
+    "/education/data-governance/": {
+      "views": 1
+    },
+    "/education/data-standardization/": {
+      "views": 1
+    },
     "/education/digital-sprout-performance-data-governance/": {
+      "views": 2
+    },
+    "/education/digital-transformation/": {
+      "views": 1
+    },
+    "/education/dit-anchor-local-commerce-creator-strategy/": {
+      "views": 1
+    },
+    "/education/dong-eui-anchor-operating-model-2026/": {
+      "views": 1
+    },
+    "/education/dynamic-assessment/": {
+      "views": 1
+    },
+    "/education/edtech-softlab-ax-operating-model-2026/": {
       "views": 1
     },
     "/education/education-basic-statistics-operating-model-2026/": {
-      "views": 1
-    },
-    "/education/education-finance-future-fund/": {
       "views": 2
     },
+    "/education/education-finance-future-fund/": {
+      "views": 3
+    },
+    "/education/education-innovation-regional-pathways/": {
+      "views": 1
+    },
     "/education/education-oda-local-ownership/": {
+      "views": 2
+    },
+    "/education/execution-portfolio/": {
       "views": 1
     },
     "/education/first-career-project-budget/": {
       "views": 5
     },
+    "/education/flagship-national-university-operating-model/": {
+      "views": 1
+    },
+    "/education/free-major-operating-system/": {
+      "views": 1
+    },
+    "/education/gangwon-anchor-community-college-operating-model/": {
+      "views": 1
+    },
+    "/education/gangwon-rise-anchor-performance-2026/": {
+      "views": 1
+    },
+    "/education/gangwon-rise-startup-camp-operating-model/": {
+      "views": 1
+    },
     "/education/glamp-research-hub-operating-model/": {
       "views": 1
     },
     "/education/global-faculty-joint-appointment/": {
-      "views": 4
+      "views": 5
+    },
+    "/education/global-talent-settlement-university-strategy/": {
+      "views": 1
+    },
+    "/education/glocal-university-performance-evaluation-2026/": {
+      "views": 1
     },
     "/education/glocal30-junior-college-track-2026/": {
       "views": 2
     },
     "/education/gou-consortium-shared-university/": {
+      "views": 2
+    },
+    "/education/graduate-pathway-indicator-governance-2026/": {
+      "views": 1
+    },
+    "/education/gwangju-anchor-incentive-allocation/": {
+      "views": 1
+    },
+    "/education/gwangju-anchor-s-grade-operating-model-2026/": {
+      "views": 1
+    },
+    "/education/gyeongnam-anchor-career-pipeline/": {
+      "views": 1
+    },
+    "/education/gyeongnam-anchor-talent-operating-model/": {
       "views": 1
     },
     "/education/gyeongnam-lifelong-education-hub/": {
+      "views": 2
+    },
+    "/education/hallym-innovation-operating-model-2026/": {
       "views": 1
     },
     "/education/hanbat-ai-design-center-strategy/": {
+      "views": 2
+    },
+    "/education/hanbat-biz-minds-daejeon-startup-pathway/": {
       "views": 1
     },
     "/education/high-school-university-learning-continuity/": {
-      "views": 2
+      "views": 3
+    },
+    "/education/higher-vocational-education/": {
+      "views": 1
+    },
+    "/education/humanities-ai-curriculum-2026/": {
+      "views": 1
+    },
+    "/education/industry-university-expo-operating-model/": {
+      "views": 1
     },
     "/education/inhatc-anchor-lifelong-platform/": {
-      "views": 2
+      "views": 3
+    },
+    "/education/inje-uhs-hospital-roadmap/": {
+      "views": 1
+    },
+    "/education/international-students-settlement-operating-model/": {
+      "views": 1
+    },
+    "/education/jeiu-anchor-lifelong-college/": {
+      "views": 1
+    },
+    "/education/jeju-rise-anchor-learncation-strategy/": {
+      "views": 1
+    },
+    "/education/jeonnam-medical-school-plan-governance/": {
+      "views": 1
     },
     "/education/job-competency/": {
       "views": 1
     },
+    "/education/joint-curriculum/": {
+      "views": 1
+    },
+    "/education/joint-r-and-d/": {
+      "views": 1
+    },
+    "/education/junior-college-innovation-student-outcomes-2026/": {
+      "views": 1
+    },
+    "/education/junior-college-presidents-survival-strategy/": {
+      "views": 1
+    },
+    "/education/junior-college-super-specialization-operating-model-2026/": {
+      "views": 1
+    },
+    "/education/junior-college-survival-strategy/": {
+      "views": 1
+    },
+    "/education/k-vocational-language-curriculum-pathway/": {
+      "views": 1
+    },
+    "/education/k-wellness-consortium-regional-strategy/": {
+      "views": 1
+    },
+    "/education/kangwon-campus-innovation-park-2026/": {
+      "views": 1
+    },
     "/education/kangwon-campus-innovation-park/": {
+      "views": 2
+    },
+    "/education/kangwon-gangneung-campus-rise-industry-portfolio-2026/": {
+      "views": 1
+    },
+    "/education/kcontent-creative-college-employment-metrics/": {
       "views": 1
     },
     "/education/kdu-sokcho-industry-curriculum/": {
-      "views": 3
+      "views": 4
+    },
+    "/education/keimyung-culture-college-rise-healthcare-2026/": {
+      "views": 1
+    },
+    "/education/kentech-organization-issues-2026/": {
+      "views": 1
     },
     "/education/kmooc-financial-literacy-credit-design/": {
+      "views": 2
+    },
+    "/education/kongju-florida-hipergator-ai-infra/": {
+      "views": 1
+    },
+    "/education/kookmin-ax-alliance-ai-x-strategy/": {
+      "views": 1
+    },
+    "/education/korea-central-asia-education-cooperation-2026/": {
+      "views": 1
+    },
+    "/education/korea-egypt-higher-education-mou/": {
+      "views": 1
+    },
+    "/education/koreatech-chungnam-talent-pipeline/": {
+      "views": 1
+    },
+    "/education/koreatech-chungnam-vocational-pipeline-2026/": {
+      "views": 1
+    },
+    "/education/kumoh-anchor-superregional-2026/": {
       "views": 2
     },
     "/education/kyungwoon-anchor-air-mobility/": {
       "views": 1
     },
     "/education/lifelong-learning-neighborhood-network/": {
-      "views": 4
+      "views": 5
+    },
+    "/education/lifelong-vocational-education/": {
+      "views": 1
+    },
+    "/education/linc-3-0/": {
+      "views": 1
+    },
+    "/education/llm-socratic-tutor-higher-education-2026/": {
+      "views": 1
     },
     "/education/migrant-student-visa-pathway/": {
+      "views": 2
+    },
+    "/education/mokpo-sunchon-medical-school-governance/": {
+      "views": 1
+    },
+    "/education/mokwon-print-market-curriculum-2026/": {
+      "views": 1
+    },
+    "/education/namwon-national-medical-school-operating-system/": {
+      "views": 1
+    },
+    "/education/national-flagship-university-operating-model/": {
       "views": 1
     },
     "/education/national-university-block-funding-decisions/": {
-      "views": 1
+      "views": 3
     },
     "/education/national-university-gender-equity-governance/": {
-      "views": 2
+      "views": 3
+    },
+    "/education/oecd-education-indicators-university-strategy-2026/": {
+      "views": 1
+    },
+    "/education/open-major/": {
+      "views": 1
+    },
+    "/education/operating-model/": {
+      "views": 1
     },
     "/education/pharmacy-accreditation-operating-model/": {
+      "views": 2
+    },
+    "/education/pharmacy-accreditation-quality-control/": {
       "views": 1
     },
     "/education/physical-ai-shared-training-infrastructure/": {
+      "views": 2
+    },
+    "/education/pknu-ax-innovation-college-strategy/": {
+      "views": 1
+    },
+    "/education/pnu-growth-engine-platform/": {
+      "views": 1
+    },
+    "/education/practical-training/": {
+      "views": 1
+    },
+    "/education/private-university-restructuring-operating-model-2026/": {
       "views": 1
     },
     "/education/private-university-specialization-strategy-2026/": {
+      "views": 2
+    },
+    "/education/pro-college-airport-anchor-operating-model/": {
+      "views": 1
+    },
+    "/education/reflective-thinking/": {
+      "views": 1
+    },
+    "/education/regional-admissions-autonomy-operating-model/": {
+      "views": 1
+    },
+    "/education/regional-flagship-selection-focus/": {
       "views": 1
     },
     "/education/regional-growth-talent-system/": {
       "views": 1
     },
+    "/education/regional-industry-linkage/": {
+      "views": 1
+    },
+    "/education/regional-rise-center/": {
+      "views": 1
+    },
+    "/education/regional-rise-committee/": {
+      "views": 1
+    },
+    "/education/regional-university-tech-commercialization/": {
+      "views": 1
+    },
+    "/education/rise-governance-operating-model-2026/": {
+      "views": 1
+    },
     "/education/rise-kpi-autonomy-university-strategy/": {
+      "views": 2
+    },
+    "/education/rise-last-mile-campus-strategy/": {
+      "views": 1
+    },
+    "/education/rise-linked-investment-university-strategy/": {
       "views": 1
     },
     "/education/robot-mobility-curriculum-consulting/": {
-      "views": 2
+      "views": 3
     },
-    "/education/scholarship-to-learning-continuity/": {
+    "/education/sanhak-mileage-student-pathway/": {
       "views": 1
     },
+    "/education/sanhakyeon-expo-operating-model/": {
+      "views": 1
+    },
+    "/education/scholarship-to-learning-continuity/": {
+      "views": 2
+    },
     "/education/scnu-anchor-bburi-talent-pipeline-2026/": {
+      "views": 1
+    },
+    "/education/scnu-global-academy-pathway-2026/": {
+      "views": 1
+    },
+    "/education/sehan-university-rise-aviation-welfare-2026/": {
       "views": 1
     },
     "/education/settlement-oriented-talent-development/": {
       "views": 1
     },
     "/education/socratic-questioning/": {
-      "views": 1
+      "views": 2
     },
     "/education/soonchunhyang-glamp-research-hub-2026/": {
+      "views": 2
+    },
+    "/education/stob-league-advanced-industry-curriculum/": {
+      "views": 1
+    },
+    "/education/strategic-field/": {
       "views": 1
     },
     "/education/student-data-portability-career-strategy/": {
       "views": 1
     },
     "/education/student-housing-learning-access/": {
-      "views": 2
+      "views": 3
     },
     "/education/student-startup-revenue-governance/": {
       "views": 2
+    },
+    "/education/students-use-ai-scores-fall/": {
+      "views": 1
+    },
+    "/education/study-korea-300k/": {
+      "views": 1
+    },
+    "/education/suncheon-jeil-ai-digital-twin-2026/": {
+      "views": 1
+    },
+    "/education/super-regional-cooperation/": {
+      "views": 1
+    },
+    "/education/topik-ai-digital-operating-model/": {
+      "views": 1
+    },
+    "/education/tuition-committee-investment-accountability/": {
+      "views": 1
+    },
+    "/education/university-ai-basic-education-operating-model/": {
+      "views": 1
     },
     "/education/university-ai-ethics-operating-model/": {
       "views": 1
@@ -495,23 +831,53 @@
     "/education/university-ai-subscription-learning-design/": {
       "views": 1
     },
+    "/education/university-disclosure-denominator-strategy/": {
+      "views": 1
+    },
     "/education/university-flexibility-learning-evidence/": {
+      "views": 2
+    },
+    "/education/university-merger-operating-model/": {
       "views": 1
     },
     "/education/university-region-committee-execution-2026/": {
+      "views": 2
+    },
+    "/education/university-regulation-autonomy-anchor/": {
+      "views": 1
+    },
+    "/education/university-reorganization/": {
+      "views": 1
+    },
+    "/education/university-search-data-governance/": {
+      "views": 1
+    },
+    "/education/university-specialization/": {
+      "views": 1
+    },
+    "/education/uos-urban-ai-curriculum-pathway/": {
       "views": 1
     },
     "/education/vietnam-study-fair-career-pathways-2026/": {
-      "views": 3
+      "views": 4
+    },
+    "/education/visa-based-student-pathway/": {
+      "views": 1
+    },
+    "/education/vocational-college-strategy-ai-anchor/": {
+      "views": 1
     },
     "/education/vocational-education-act/": {
       "views": 1
     },
     "/education/vocational-graduate-pathway/": {
-      "views": 1
+      "views": 2
     },
     "/education/youth-internship-university-job-design/": {
-      "views": 2
+      "views": 3
+    },
+    "/education/youth-policy-forum-feedback-loop/": {
+      "views": 1
     },
     "/education/zpd/": {
       "views": 2
@@ -595,10 +961,7 @@
       "views": 1
     },
     "/graph/": {
-      "views": 4
-    },
-    "/gyeongbuk-robot-specialization-university/": {
-      "views": 1
+      "views": 5
     },
     "/gyeonggi-five-regions/": {
       "views": 1
@@ -705,28 +1068,94 @@
     "/investing/2026-11-10-us/": {
       "views": 3
     },
+    "/investing/2026-11-11-korea/": {
+      "views": 1
+    },
     "/investing/2026-11-11-us/": {
       "views": 2
     },
+    "/investing/2026-11-12-korea/": {
+      "views": 1
+    },
     "/investing/2026-11-12-us/": {
+      "views": 1
+    },
+    "/investing/2026-11-13-korea/": {
       "views": 1
     },
     "/investing/2026-11-13-us/": {
       "views": 1
     },
     "/investing/2026-11-16-korea/": {
-      "views": 2
+      "views": 3
+    },
+    "/investing/2026-11-16-us/": {
+      "views": 1
+    },
+    "/investing/2026-11-17-korea/": {
+      "views": 1
+    },
+    "/investing/2026-11-17-us/": {
+      "views": 1
+    },
+    "/investing/2026-11-18-korea/": {
+      "views": 1
+    },
+    "/investing/2026-11-18-us/": {
+      "views": 1
+    },
+    "/investing/2026-11-19-korea/": {
+      "views": 1
+    },
+    "/investing/2026-11-19-us/": {
+      "views": 1
+    },
+    "/investing/2026-11-20-korea/": {
+      "views": 1
+    },
+    "/investing/2026-11-20-us/": {
+      "views": 1
+    },
+    "/investing/2026-11-23-korea/": {
+      "views": 1
+    },
+    "/investing/2026-11-23-us/": {
+      "views": 1
+    },
+    "/investing/2026-11-24-korea/": {
+      "views": 1
     },
     "/investing/2026-11-24-us/": {
       "views": 1
     },
-    "/investing/2026-11-25-us/": {
+    "/investing/2026-11-25-korea/": {
       "views": 1
+    },
+    "/investing/2026-11-25-us/": {
+      "views": 2
     },
     "/investing/2026-11-26-korea/": {
       "views": 2
     },
+    "/investing/2026-11-27-korea/": {
+      "views": 1
+    },
+    "/investing/2026-11-27-us/": {
+      "views": 1
+    },
+    "/investing/2026-11-30-korea/": {
+      "views": 1
+    },
     "/investing/2026-11-30-us/": {
+      "views": 1
+    },
+    "/investing/2026-12-01-korea/": {
+      "views": 1
+    },
+    "/investing/2026-12-01-us/": {
+      "views": 1
+    },
+    "/investing/2026-12-02-us/": {
       "views": 1
     },
     "/investing/csi300/": {
@@ -763,7 +1192,7 @@
       "views": 2
     },
     "/macos/pip_install/": {
-      "views": 8
+      "views": 7
     },
     "/macos/tidal-dl/": {
       "views": 2
@@ -847,7 +1276,7 @@
       "views": 1
     },
     "/opt-out/": {
-      "views": 2
+      "views": 1
     },
     "/outcome-indicators/": {
       "views": 1
@@ -865,9 +1294,6 @@
       "views": 1
     },
     "/regional-talent/": {
-      "views": 1
-    },
-    "/rise-performance-evaluation/": {
       "views": 1
     },
     "/rise/": {
@@ -904,7 +1330,7 @@
       "views": 3
     },
     "/tags/": {
-      "views": 2
+      "views": 3
     },
     "/tags/5극3특/": {
       "views": 1
@@ -913,7 +1339,7 @@
       "views": 1
     },
     "/tags/ai/": {
-      "views": 5
+      "views": 6
     },
     "/tags/aid전환/": {
       "views": 1
@@ -1056,6 +1482,9 @@
     "/tags/just-transition/": {
       "views": 1
     },
+    "/tags/k-mooc/": {
+      "views": 1
+    },
     "/tags/knowledge-ecosystem/": {
       "views": 1
     },
@@ -1070,6 +1499,9 @@
     },
     "/tags/markdown-hangul/": {
       "views": 3
+    },
+    "/tags/market/": {
+      "views": 1
     },
     "/tags/oecd교육지표/": {
       "views": 1
@@ -1120,6 +1552,9 @@
       "views": 1
     },
     "/tags/고등교육예산/": {
+      "views": 1
+    },
+    "/tags/공동교육과정/": {
       "views": 1
     },
     "/tags/공동학위/": {
@@ -1180,7 +1615,7 @@
       "views": 1
     },
     "/tags/싱가포르/": {
-      "views": 1
+      "views": 2
     },
     "/tags/업무재설계/": {
       "views": 1
