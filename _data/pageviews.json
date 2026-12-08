@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T07:54:50.658141+00:00",
+    "generated_at": "2026-12-08T10:50:23.708058+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 135
+      "views": 139
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -34,9 +34,6 @@
       "views": 2
     },
     "/ai-governance/": {
-      "views": 1
-    },
-    "/ai-risk-self-assessment/": {
       "views": 1
     },
     "/ai-work-data-control/": {
@@ -75,28 +72,16 @@
     "/ai/ai-hacking-shinhan-bank-artex/": {
       "views": 1
     },
-    "/ai/ai-inflation/": {
-      "views": 1
-    },
     "/ai/ai-junior-work-learning/": {
-      "views": 3
+      "views": 2
     },
     "/ai/ai-learning-assessment/": {
       "views": 4
     },
-    "/ai/ai-makers-ask-to-slow-down/": {
-      "views": 1
-    },
     "/ai/ai-productivity-conference-synthesis/": {
       "views": 5
     },
-    "/ai/ai-research-university-performance/": {
-      "views": 1
-    },
     "/ai/ai-slop-human-responsibility/": {
-      "views": 1
-    },
-    "/ai/ai-slop-taste-editor/": {
       "views": 1
     },
     "/ai/ai-took-easy-work-first/": {
@@ -106,9 +91,6 @@
       "views": 1
     },
     "/ai/ai-wealth-musk-anthropic-public-benefit/": {
-      "views": 1
-    },
-    "/ai/ai-workstation-finetuning-mac-studio-dgx-spark-ryzen-ai-max/": {
       "views": 1
     },
     "/ai/apple-memory-exit-strategy-nasdaq-memory-selloff/": {
@@ -121,10 +103,10 @@
       "views": 1
     },
     "/ai/chatgpt-desktop-codex-work-os/": {
-      "views": 2
+      "views": 1
     },
     "/ai/chatgpt-work-codex-university-classroom/": {
-      "views": 2
+      "views": 1
     },
     "/ai/claude-code-domain-expertise/": {
       "views": 3
@@ -132,13 +114,7 @@
     "/ai/cuda/": {
       "views": 1
     },
-    "/ai/device-sovereignty/": {
-      "views": 1
-    },
     "/ai/finetuning/": {
-      "views": 1
-    },
-    "/ai/from-prompt-to-graph-engineering/": {
       "views": 1
     },
     "/ai/gemini-robotics-2-physical-ai/": {
@@ -160,7 +136,7 @@
       "views": 2
     },
     "/ai/hyundai-ax-proper-ai-use/": {
-      "views": 2
+      "views": 3
     },
     "/ai/karpathy-llm-wiki-digital-garden/": {
       "views": 2
@@ -175,9 +151,6 @@
       "views": 1
     },
     "/ai/mlx/": {
-      "views": 1
-    },
-    "/ai/on-device-ai/": {
       "views": 1
     },
     "/ai/prompt-training-work-redesign/": {
@@ -214,16 +187,13 @@
       "views": 1
     },
     "/ai/vibe-coding-to-spec-coding/": {
-      "views": 2
+      "views": 1
     },
     "/ai/why-ai-managed-wiki-rots/": {
       "views": 2
     },
     "/ai/will-ai-remove-middle-managers/": {
       "views": 2
-    },
-    "/ai/work-to-tool-ai-coding/": {
-      "views": 1
     },
     "/backlink/": {
       "views": 1
@@ -286,9 +256,6 @@
       "views": 1
     },
     "/dev/stats-method/planning/": {
-      "views": 1
-    },
-    "/digital-badge/": {
       "views": 1
     },
     "/digital-garden-concept/": {
@@ -400,6 +367,9 @@
       "views": 1
     },
     "/education/busan-hanwha-contract-degree/": {
+      "views": 1
+    },
+    "/education/career-experience-university-curriculum/": {
       "views": 1
     },
     "/education/central-asia-education-cooperation-operating-model/": {
@@ -823,7 +793,7 @@
       "views": 1
     },
     "/education/university-ai-basic-education-operating-model/": {
-      "views": 1
+      "views": 2
     },
     "/education/university-ai-ethics-operating-model/": {
       "views": 1
@@ -841,7 +811,7 @@
       "views": 1
     },
     "/education/university-region-committee-execution-2026/": {
-      "views": 2
+      "views": 3
     },
     "/education/university-regulation-autonomy-anchor/": {
       "views": 1
@@ -871,7 +841,7 @@
       "views": 1
     },
     "/education/vocational-graduate-pathway/": {
-      "views": 2
+      "views": 1
     },
     "/education/youth-internship-university-job-design/": {
       "views": 3
@@ -964,13 +934,10 @@
       "views": 5
     },
     "/gyeonggi-five-regions/": {
-      "views": 1
+      "views": 2
     },
     "/gyeonggi-rise/": {
-      "views": 3
-    },
-    "/healthcare-departments/": {
-      "views": 1
+      "views": 2
     },
     "/integrated-admission/": {
       "views": 1
@@ -1327,10 +1294,10 @@
       "views": 1
     },
     "/student-portfolio/": {
-      "views": 3
+      "views": 2
     },
     "/tags/": {
-      "views": 3
+      "views": 4
     },
     "/tags/5극3특/": {
       "views": 1
@@ -1413,9 +1380,6 @@
     "/tags/climate-finance/": {
       "views": 1
     },
-    "/tags/codemirror/": {
-      "views": 1
-    },
     "/tags/conference/": {
       "views": 1
     },
@@ -1471,7 +1435,7 @@
       "views": 1
     },
     "/tags/hstech/": {
-      "views": 3
+      "views": 2
     },
     "/tags/inclusive-leadership/": {
       "views": 1
@@ -1498,7 +1462,7 @@
       "views": 1
     },
     "/tags/markdown-hangul/": {
-      "views": 3
+      "views": 2
     },
     "/tags/market/": {
       "views": 1
@@ -1510,7 +1474,7 @@
       "views": 2
     },
     "/tags/pdf-generation/": {
-      "views": 3
+      "views": 2
     },
     "/tags/project-management/": {
       "views": 1
@@ -1581,6 +1545,9 @@
     "/tags/노동전환/": {
       "views": 1
     },
+    "/tags/대입/": {
+      "views": 1
+    },
     "/tags/대학리뷰/": {
       "views": 1
     },
@@ -1632,9 +1599,6 @@
     "/tags/전남광주/": {
       "views": 1
     },
-    "/tags/정보보호/": {
-      "views": 1
-    },
     "/tags/직무역량/": {
       "views": 1
     },
@@ -1654,6 +1618,9 @@
       "views": 1
     },
     "/tags/학생역량/": {
+      "views": 1
+    },
+    "/tags/학생지원/": {
       "views": 1
     },
     "/tags/학습경험기록/": {
@@ -1723,7 +1690,7 @@
       "views": 1
     },
     "/theory/kobest/": {
-      "views": 2
+      "views": 3
     },
     "/theory/krashen-i1/": {
       "views": 2
@@ -1762,7 +1729,7 @@
       "views": 1
     },
     "/welcome-to-market-analysis/": {
-      "views": 3
+      "views": 4
     }
   }
 }
