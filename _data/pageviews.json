@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T11:07:06.176683+00:00",
+    "generated_at": "2026-12-10T14:18:30.004048+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 141
+      "views": 130
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -31,12 +31,6 @@
       "views": 2
     },
     "/about/": {
-      "views": 2
-    },
-    "/ai-governance/": {
-      "views": 1
-    },
-    "/ai-x/": {
       "views": 1
     },
     "/ai/": {
@@ -73,7 +67,7 @@
       "views": 2
     },
     "/ai/ai-learning-assessment/": {
-      "views": 4
+      "views": 1
     },
     "/ai/ai-productivity-conference-synthesis/": {
       "views": 5
@@ -199,13 +193,13 @@
       "views": 2
     },
     "/college-consulting/": {
-      "views": 6
+      "views": 5
     },
     "/college-reviews/": {
       "views": 3
     },
     "/company-project-based-learning/": {
-      "views": 3
+      "views": 2
     },
     "/dev/claude-code-team-dashboard/": {
       "views": 1
@@ -263,6 +257,9 @@
     },
     "/education/admissions-platform-governance-2026/": {
       "views": 1
+    },
+    "/education/advanced-industry-specialization-renewal/": {
+      "views": 2
     },
     "/education/advanced-training-learning-evidence/": {
       "views": 1
@@ -376,7 +373,7 @@
       "views": 2
     },
     "/education/chungbuk-anchor-settlement-ecosystem/": {
-      "views": 2
+      "views": 1
     },
     "/education/chungbuk-rise-startup-camp-operating-model/": {
       "views": 1
@@ -436,7 +433,7 @@
       "views": 1
     },
     "/education/education-basic-statistics-operating-model-2026/": {
-      "views": 1
+      "views": 2
     },
     "/education/education-finance-future-fund/": {
       "views": 3
@@ -495,6 +492,9 @@
     "/education/gwangju-anchor-s-grade-operating-model-2026/": {
       "views": 1
     },
+    "/education/gwangju-anchor-s-grade-operating-model/": {
+      "views": 1
+    },
     "/education/gyeongnam-anchor-career-pipeline/": {
       "views": 1
     },
@@ -526,7 +526,7 @@
       "views": 1
     },
     "/education/inhatc-anchor-lifelong-platform/": {
-      "views": 3
+      "views": 2
     },
     "/education/inje-uhs-hospital-roadmap/": {
       "views": 1
@@ -583,7 +583,7 @@
       "views": 1
     },
     "/education/kdu-sokcho-industry-curriculum/": {
-      "views": 4
+      "views": 1
     },
     "/education/keimyung-culture-college-rise-healthcare-2026/": {
       "views": 1
@@ -619,7 +619,7 @@
       "views": 1
     },
     "/education/lifelong-learning-neighborhood-network/": {
-      "views": 3
+      "views": 2
     },
     "/education/lifelong-vocational-education/": {
       "views": 1
@@ -646,7 +646,7 @@
       "views": 1
     },
     "/education/national-university-block-funding-decisions/": {
-      "views": 3
+      "views": 4
     },
     "/education/national-university-gender-equity-governance/": {
       "views": 3
@@ -793,7 +793,7 @@
       "views": 1
     },
     "/education/university-ai-subscription-learning-design/": {
-      "views": 1
+      "views": 2
     },
     "/education/university-disclosure-denominator-strategy/": {
       "views": 1
@@ -820,10 +820,10 @@
       "views": 1
     },
     "/education/uos-urban-ai-curriculum-pathway/": {
-      "views": 1
+      "views": 2
     },
     "/education/vietnam-study-fair-career-pathways-2026/": {
-      "views": 4
+      "views": 1
     },
     "/education/visa-based-student-pathway/": {
       "views": 1
@@ -909,32 +909,20 @@
     "/ffbcd63b-6568-4d04-833e-d5b06dfd6930/": {
       "views": 1
     },
-    "/food-tech/": {
-      "views": 1
-    },
     "/g7-gx-industry-axis/": {
       "views": 4
     },
     "/gaia/": {
       "views": 1
     },
-    "/generative-ai-privacy-protection/": {
-      "views": 1
-    },
-    "/graduate-pathway-tracking/": {
-      "views": 1
-    },
     "/graph/": {
-      "views": 5
+      "views": 2
     },
     "/gyeonggi-five-regions/": {
-      "views": 2
+      "views": 1
     },
     "/gyeonggi-rise/": {
       "views": 2
-    },
-    "/integrated-admission/": {
-      "views": 1
     },
     "/investing/2026-02-13-korea/": {
       "views": 1
@@ -991,7 +979,7 @@
       "views": 1
     },
     "/investing/2026-11-02-us/": {
-      "views": 2
+      "views": 1
     },
     "/investing/2026-11-03-korea/": {
       "views": 1
@@ -1134,16 +1122,7 @@
     "/investing/spx/": {
       "views": 1
     },
-    "/k-beauty/": {
-      "views": 1
-    },
-    "/k-move/": {
-      "views": 1
-    },
     "/kmedi/": {
-      "views": 1
-    },
-    "/llm-wiki/": {
       "views": 1
     },
     "/macos/application10/": {
@@ -1153,24 +1132,12 @@
       "views": 2
     },
     "/macos/pip_install/": {
-      "views": 6
+      "views": 3
     },
     "/macos/tidal-dl/": {
       "views": 2
     },
-    "/major-free-choice/": {
-      "views": 1
-    },
-    "/manufacturing-ai/": {
-      "views": 1
-    },
     "/microdegree/": {
-      "views": 1
-    },
-    "/modular-curriculum/": {
-      "views": 1
-    },
-    "/northern-gyeonggi-growth-hub/": {
       "views": 1
     },
     "/notes/ai-에이전트/": {
@@ -1239,19 +1206,10 @@
     "/opt-out/": {
       "views": 1
     },
-    "/outcome-indicators/": {
-      "views": 1
-    },
     "/overseas-employment/": {
       "views": 1
     },
     "/rag/": {
-      "views": 1
-    },
-    "/regional-settlement/": {
-      "views": 1
-    },
-    "/regional-talent/": {
       "views": 1
     },
     "/rise/": {
@@ -1273,9 +1231,6 @@
       "views": 1
     },
     "/settlement-rate/": {
-      "views": 2
-    },
-    "/student-mobility/": {
       "views": 1
     },
     "/student-portfolio/": {
@@ -1290,8 +1245,11 @@
     "/tags/ai-dx/": {
       "views": 1
     },
+    "/tags/ai-인재양성/": {
+      "views": 1
+    },
     "/tags/ai/": {
-      "views": 6
+      "views": 4
     },
     "/tags/aid전환/": {
       "views": 1
@@ -1338,6 +1296,9 @@
     "/tags/alienmind/": {
       "views": 1
     },
+    "/tags/apec/": {
+      "views": 1
+    },
     "/tags/ax/": {
       "views": 1
     },
@@ -1370,6 +1331,9 @@
     },
     "/tags/csi300/": {
       "views": 2
+    },
+    "/tags/cursor/": {
+      "views": 1
     },
     "/tags/dev/": {
       "views": 1
@@ -1408,6 +1372,9 @@
       "views": 2
     },
     "/tags/geminirobotics2/": {
+      "views": 1
+    },
+    "/tags/gmp/": {
       "views": 1
     },
     "/tags/gou컨소시엄/": {
@@ -1470,9 +1437,6 @@
     "/tags/renewable-energy/": {
       "views": 1
     },
-    "/tags/running/": {
-      "views": 1
-    },
     "/tags/spacex/": {
       "views": 1
     },
@@ -1506,6 +1470,9 @@
     "/tags/고교대학연계/": {
       "views": 1
     },
+    "/tags/고교학점제/": {
+      "views": 1
+    },
     "/tags/고등교육예산/": {
       "views": 1
     },
@@ -1515,10 +1482,16 @@
     "/tags/공동학위/": {
       "views": 1
     },
+    "/tags/공동활용/": {
+      "views": 1
+    },
     "/tags/공익기금/": {
       "views": 1
     },
     "/tags/광주앵커/": {
+      "views": 1
+    },
+    "/tags/교수학습지원/": {
       "views": 1
     },
     "/tags/교원겸직/": {
@@ -1528,16 +1501,43 @@
       "views": 1
     },
     "/tags/교육oda/": {
+      "views": 2
+    },
+    "/tags/교육검색/": {
+      "views": 1
+    },
+    "/tags/교육과정-개발/": {
       "views": 1
     },
     "/tags/교육과정개발/": {
       "views": 1
     },
+    "/tags/교육기회/": {
+      "views": 1
+    },
+    "/tags/교육여건/": {
+      "views": 1
+    },
+    "/tags/교육투자/": {
+      "views": 1
+    },
     "/tags/교육평가/": {
       "views": 1
     },
-    "/tags/국제공동연구/": {
+    "/tags/교육혁신선도지역/": {
       "views": 1
+    },
+    "/tags/국가장학금/": {
+      "views": 1
+    },
+    "/tags/국립대학/": {
+      "views": 1
+    },
+    "/tags/국방ax/": {
+      "views": 1
+    },
+    "/tags/국제공동연구/": {
+      "views": 2
     },
     "/tags/글로벌전남아카데미/": {
       "views": 1
@@ -1545,7 +1545,13 @@
     "/tags/금융교육/": {
       "views": 1
     },
+    "/tags/기숙사/": {
+      "views": 1
+    },
     "/tags/나노디그리/": {
+      "views": 1
+    },
+    "/tags/네이버/": {
       "views": 1
     },
     "/tags/노동전환/": {
@@ -1554,13 +1560,34 @@
     "/tags/대입/": {
       "views": 1
     },
+    "/tags/대학-간-협력/": {
+      "views": 1
+    },
+    "/tags/대학거버넌스/": {
+      "views": 1
+    },
+    "/tags/대학국제화/": {
+      "views": 1
+    },
     "/tags/대학규제혁신/": {
       "views": 1
     },
     "/tags/대학리뷰/": {
       "views": 1
     },
+    "/tags/대학원/": {
+      "views": 1
+    },
     "/tags/대학원교육/": {
+      "views": 1
+    },
+    "/tags/대학특성화/": {
+      "views": 1
+    },
+    "/tags/등록금심의위원회/": {
+      "views": 1
+    },
+    "/tags/디지털새싹/": {
       "views": 1
     },
     "/tags/루프엔지니어링/": {
@@ -1575,10 +1602,31 @@
     "/tags/멘토링/": {
       "views": 1
     },
+    "/tags/목원대학교/": {
+      "views": 1
+    },
+    "/tags/미래모빌리티/": {
+      "views": 1
+    },
+    "/tags/미래차/": {
+      "views": 1
+    },
     "/tags/바이오인재/": {
       "views": 1
     },
+    "/tags/베트남/": {
+      "views": 1
+    },
+    "/tags/부트캠프/": {
+      "views": 1
+    },
     "/tags/서울대10개만들기/": {
+      "views": 1
+    },
+    "/tags/선행학습인정/": {
+      "views": 1
+    },
+    "/tags/속초/": {
       "views": 1
     },
     "/tags/수산업/": {
@@ -1590,11 +1638,23 @@
     "/tags/스캐폴딩/": {
       "views": 1
     },
+    "/tags/시각디자인/": {
+      "views": 1
+    },
     "/tags/신입육성/": {
       "views": 1
     },
     "/tags/싱가포르/": {
       "views": 2
+    },
+    "/tags/아주대/": {
+      "views": 1
+    },
+    "/tags/아주대학교/": {
+      "views": 1
+    },
+    "/tags/양성평등/": {
+      "views": 1
     },
     "/tags/업무재설계/": {
       "views": 1
@@ -1602,16 +1662,52 @@
     "/tags/업무혁신/": {
       "views": 1
     },
+    "/tags/역량평가/": {
+      "views": 1
+    },
     "/tags/연구성과/": {
+      "views": 1
+    },
+    "/tags/연구성과관리/": {
       "views": 1
     },
     "/tags/연구인력양성/": {
       "views": 1
     },
+    "/tags/영재교육/": {
+      "views": 1
+    },
+    "/tags/인문교육/": {
+      "views": 1
+    },
+    "/tags/인문사회연구/": {
+      "views": 1
+    },
+    "/tags/인문주간/": {
+      "views": 1
+    },
     "/tags/일론머스크/": {
       "views": 1
     },
+    "/tags/정보보호/": {
+      "views": 1
+    },
+    "/tags/지역인재양성/": {
+      "views": 1
+    },
+    "/tags/직무설계/": {
+      "views": 1
+    },
     "/tags/직무역량/": {
+      "views": 1
+    },
+    "/tags/질관리/": {
+      "views": 1
+    },
+    "/tags/첨단산업인재양성/": {
+      "views": 1
+    },
+    "/tags/청년인턴/": {
       "views": 1
     },
     "/tags/충남/": {
@@ -1626,10 +1722,16 @@
     "/tags/평가설계/": {
       "views": 1
     },
+    "/tags/폐교활용/": {
+      "views": 1
+    },
     "/tags/프로젝트기반학습/": {
       "views": 1
     },
     "/tags/프롬프트/": {
+      "views": 1
+    },
+    "/tags/학생성공/": {
       "views": 1
     },
     "/tags/학생역량/": {
@@ -1641,7 +1743,16 @@
     "/tags/학생지원/": {
       "views": 1
     },
+    "/tags/학술진흥법/": {
+      "views": 1
+    },
     "/tags/학습경험기록/": {
+      "views": 1
+    },
+    "/tags/학습성과/": {
+      "views": 1
+    },
+    "/tags/학업지속/": {
       "views": 1
     },
     "/theory/ablation-study/": {
