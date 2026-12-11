@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T14:18:30.004048+00:00",
+    "generated_at": "2026-12-11T14:55:19.232735+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 130
+      "views": 137
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -26,9 +26,6 @@
     },
     "/42f78c34-e0b7-43bd-bdbd-d28b85e23117/": {
       "views": 1
-    },
-    "/7e565bcd-ec1f-4588-b009-c0baf8c4415f/": {
-      "views": 2
     },
     "/about/": {
       "views": 1
@@ -64,7 +61,7 @@
       "views": 1
     },
     "/ai/ai-junior-work-learning/": {
-      "views": 2
+      "views": 1
     },
     "/ai/ai-learning-assessment/": {
       "views": 1
@@ -79,9 +76,6 @@
       "views": 1
     },
     "/ai/ai-tutor/": {
-      "views": 1
-    },
-    "/ai/ai-wealth-musk-anthropic-public-benefit/": {
       "views": 1
     },
     "/ai/apple-memory-exit-strategy-nasdaq-memory-selloff/": {
@@ -361,7 +355,7 @@
       "views": 1
     },
     "/education/career-experience-university-curriculum/": {
-      "views": 1
+      "views": 2
     },
     "/education/central-asia-education-cooperation-operating-model/": {
       "views": 1
@@ -385,7 +379,7 @@
       "views": 1
     },
     "/education/closed-school-regional-learning-hub/": {
-      "views": 2
+      "views": 1
     },
     "/education/cnu-kongju-integration-governance/": {
       "views": 1
@@ -553,7 +547,7 @@
       "views": 1
     },
     "/education/junior-college-innovation-student-outcomes-2026/": {
-      "views": 1
+      "views": 2
     },
     "/education/junior-college-presidents-survival-strategy/": {
       "views": 1
@@ -674,6 +668,9 @@
     },
     "/education/pnu-growth-engine-platform/": {
       "views": 1
+    },
+    "/education/postdoc-legal-status-university-operating-model-2026/": {
+      "views": 2
     },
     "/education/practical-training/": {
       "views": 1
@@ -954,9 +951,6 @@
     "/investing/2026-10-12-korea/": {
       "views": 1
     },
-    "/investing/2026-10-14-us/": {
-      "views": 1
-    },
     "/investing/2026-10-26-us/": {
       "views": 1
     },
@@ -1117,7 +1111,7 @@
       "views": 1
     },
     "/investing/hstech/": {
-      "views": 1
+      "views": 2
     },
     "/investing/spx/": {
       "views": 1
@@ -1138,6 +1132,12 @@
       "views": 2
     },
     "/microdegree/": {
+      "views": 1
+    },
+    "/notes/5극3특-공유대학/": {
+      "views": 1
+    },
+    "/notes/5극3특/": {
       "views": 1
     },
     "/notes/ai-에이전트/": {
@@ -1264,6 +1264,9 @@
       "views": 1
     },
     "/tags/ai디자인센터/": {
+      "views": 1
+    },
+    "/tags/ai부트캠프/": {
       "views": 1
     },
     "/tags/ai시스템/": {
@@ -1467,6 +1470,9 @@
     "/tags/거버넌스/": {
       "views": 1
     },
+    "/tags/경동대학교/": {
+      "views": 1
+    },
     "/tags/고교대학연계/": {
       "views": 1
     },
@@ -1608,6 +1614,9 @@
     "/tags/미래모빌리티/": {
       "views": 1
     },
+    "/tags/미래인재성장자금/": {
+      "views": 1
+    },
     "/tags/미래차/": {
       "views": 1
     },
@@ -1692,6 +1701,9 @@
     "/tags/정보보호/": {
       "views": 1
     },
+    "/tags/지방국립대/": {
+      "views": 1
+    },
     "/tags/지역인재양성/": {
       "views": 1
     },
@@ -1734,9 +1746,6 @@
     "/tags/학생성공/": {
       "views": 1
     },
-    "/tags/학생역량/": {
-      "views": 1
-    },
     "/tags/학생주거/": {
       "views": 1
     },
@@ -1765,7 +1774,7 @@
       "views": 1
     },
     "/theory/cohens-d/": {
-      "views": 3
+      "views": 2
     },
     "/theory/confidence/": {
       "views": 1
