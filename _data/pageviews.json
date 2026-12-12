@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T14:55:19.232735+00:00",
+    "generated_at": "2026-12-12T14:42:05.339646+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 137
+      "views": 142
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -28,7 +28,7 @@
       "views": 1
     },
     "/about/": {
-      "views": 1
+      "views": 2
     },
     "/ai/": {
       "views": 1
@@ -67,7 +67,7 @@
       "views": 1
     },
     "/ai/ai-productivity-conference-synthesis/": {
-      "views": 5
+      "views": 4
     },
     "/ai/ai-slop-human-responsibility/": {
       "views": 1
@@ -193,7 +193,7 @@
       "views": 3
     },
     "/company-project-based-learning/": {
-      "views": 2
+      "views": 3
     },
     "/dev/claude-code-team-dashboard/": {
       "views": 1
@@ -202,7 +202,7 @@
       "views": 1
     },
     "/dev/macos/sidecarpatcher/": {
-      "views": 1
+      "views": 4
     },
     "/dev/markdown-hangul/part-1/": {
       "views": 1
@@ -244,7 +244,7 @@
       "views": 1
     },
     "/education/2026-university-innovation-support-plan/": {
-      "views": 2
+      "views": 3
     },
     "/education/academic-outcomes-ownership-governance/": {
       "views": 3
@@ -292,7 +292,7 @@
       "views": 2
     },
     "/education/ajou-defense-physical-ai-hub/": {
-      "views": 1
+      "views": 3
     },
     "/education/anchor-decree-regulation-feedback/": {
       "views": 1
@@ -325,7 +325,7 @@
       "views": 3
     },
     "/education/arwu-award-research-governance/": {
-      "views": 1
+      "views": 2
     },
     "/education/basic-education-statistics-university-structure/": {
       "views": 2
@@ -337,7 +337,7 @@
       "views": 1
     },
     "/education/bootcamp-student-youth-pathways/": {
-      "views": 2
+      "views": 3
     },
     "/education/buk-anchor-superregional-university-2026/": {
       "views": 1
@@ -346,7 +346,7 @@
       "views": 1
     },
     "/education/busan-anchor-open-uic/": {
-      "views": 1
+      "views": 2
     },
     "/education/busan-anchor-youth-retention/": {
       "views": 1
@@ -373,7 +373,7 @@
       "views": 1
     },
     "/education/chungnam-anchor-operating-model/": {
-      "views": 1
+      "views": 2
     },
     "/education/chunhae-yoga-degree-wellness-strategy/": {
       "views": 1
@@ -463,7 +463,7 @@
       "views": 1
     },
     "/education/global-faculty-joint-appointment/": {
-      "views": 5
+      "views": 4
     },
     "/education/global-talent-settlement-university-strategy/": {
       "views": 1
@@ -481,10 +481,10 @@
       "views": 1
     },
     "/education/gwangju-anchor-incentive-allocation/": {
-      "views": 1
+      "views": 2
     },
     "/education/gwangju-anchor-s-grade-operating-model-2026/": {
-      "views": 1
+      "views": 2
     },
     "/education/gwangju-anchor-s-grade-operating-model/": {
       "views": 1
@@ -520,7 +520,7 @@
       "views": 1
     },
     "/education/inhatc-anchor-lifelong-platform/": {
-      "views": 2
+      "views": 3
     },
     "/education/inje-uhs-hospital-roadmap/": {
       "views": 1
@@ -529,13 +529,13 @@
       "views": 1
     },
     "/education/jeiu-anchor-lifelong-college/": {
-      "views": 1
+      "views": 2
     },
     "/education/jeju-rise-anchor-learncation-strategy/": {
       "views": 1
     },
     "/education/jeonnam-medical-school-plan-governance/": {
-      "views": 1
+      "views": 2
     },
     "/education/job-competency/": {
       "views": 1
@@ -682,7 +682,7 @@
       "views": 2
     },
     "/education/pro-college-airport-anchor-operating-model/": {
-      "views": 1
+      "views": 2
     },
     "/education/reflective-thinking/": {
       "views": 1
@@ -945,13 +945,7 @@
     "/investing/2026-10-01-korea/": {
       "views": 1
     },
-    "/investing/2026-10-06-korea/": {
-      "views": 1
-    },
     "/investing/2026-10-12-korea/": {
-      "views": 1
-    },
-    "/investing/2026-10-26-us/": {
       "views": 1
     },
     "/investing/2026-10-28-korea/": {
@@ -1215,6 +1209,9 @@
     "/rise/": {
       "views": 1
     },
+    "/running/2026-05-31-trail-running-training-log/": {
+      "views": 1
+    },
     "/running/2026-06-07-trail-running-training-log/": {
       "views": 1
     },
@@ -1227,6 +1224,9 @@
     "/running/러닝-훈련-로그/": {
       "views": 1
     },
+    "/running/트레일러닝-장비-체크리스트/": {
+      "views": 1
+    },
     "/scholarships/": {
       "views": 1
     },
@@ -1237,7 +1237,7 @@
       "views": 2
     },
     "/tags/": {
-      "views": 4
+      "views": 3
     },
     "/tags/5극3특/": {
       "views": 1
@@ -1266,6 +1266,9 @@
     "/tags/ai디자인센터/": {
       "views": 1
     },
+    "/tags/ai보안/": {
+      "views": 1
+    },
     "/tags/ai부트캠프/": {
       "views": 1
     },
@@ -1278,6 +1281,12 @@
     "/tags/ai위험관리/": {
       "views": 1
     },
+    "/tags/ai윤리/": {
+      "views": 1
+    },
+    "/tags/ai융합/": {
+      "views": 1
+    },
     "/tags/ai융합인재/": {
       "views": 1
     },
@@ -1288,6 +1297,12 @@
       "views": 1
     },
     "/tags/ai인플레이션/": {
+      "views": 1
+    },
+    "/tags/ai전환/": {
+      "views": 1
+    },
+    "/tags/ai중심대학/": {
       "views": 1
     },
     "/tags/ai평가/": {
@@ -1329,9 +1344,6 @@
     "/tags/climate-finance/": {
       "views": 1
     },
-    "/tags/conference/": {
-      "views": 1
-    },
     "/tags/csi300/": {
       "views": 2
     },
@@ -1345,9 +1357,6 @@
       "views": 1
     },
     "/tags/digital-infrastructure/": {
-      "views": 1
-    },
-    "/tags/digital-public-goods/": {
       "views": 1
     },
     "/tags/digital-trade/": {
@@ -1392,9 +1401,6 @@
     "/tags/hstech/": {
       "views": 3
     },
-    "/tags/inclusive-leadership/": {
-      "views": 1
-    },
     "/tags/intellectual-capital/": {
       "views": 1
     },
@@ -1404,10 +1410,10 @@
     "/tags/k-mooc/": {
       "views": 1
     },
-    "/tags/knowledge-ecosystem/": {
+    "/tags/k연어/": {
       "views": 1
     },
-    "/tags/k연어/": {
+    "/tags/k콘텐츠/": {
       "views": 1
     },
     "/tags/linc3-0/": {
@@ -1417,7 +1423,7 @@
       "views": 1
     },
     "/tags/markdown-hangul/": {
-      "views": 2
+      "views": 1
     },
     "/tags/market/": {
       "views": 1
@@ -1428,9 +1434,6 @@
     "/tags/official-doc/": {
       "views": 2
     },
-    "/tags/pdf-generation/": {
-      "views": 2
-    },
     "/tags/project-management/": {
       "views": 1
     },
@@ -1438,9 +1441,6 @@
       "views": 1
     },
     "/tags/renewable-energy/": {
-      "views": 1
-    },
-    "/tags/spacex/": {
       "views": 1
     },
     "/tags/studykorea300k/": {
@@ -1620,9 +1620,6 @@
     "/tags/미래차/": {
       "views": 1
     },
-    "/tags/바이오인재/": {
-      "views": 1
-    },
     "/tags/베트남/": {
       "views": 1
     },
@@ -1695,9 +1692,6 @@
     "/tags/인문주간/": {
       "views": 1
     },
-    "/tags/일론머스크/": {
-      "views": 1
-    },
     "/tags/정보보호/": {
       "views": 1
     },
@@ -1753,9 +1747,6 @@
       "views": 1
     },
     "/tags/학술진흥법/": {
-      "views": 1
-    },
-    "/tags/학습경험기록/": {
       "views": 1
     },
     "/tags/학습성과/": {
