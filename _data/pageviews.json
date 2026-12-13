@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-12T14:42:05.339646+00:00",
+    "generated_at": "2026-12-13T13:14:13.713713+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
@@ -28,7 +28,7 @@
       "views": 1
     },
     "/about/": {
-      "views": 2
+      "views": 3
     },
     "/ai/": {
       "views": 1
@@ -142,7 +142,7 @@
       "views": 1
     },
     "/ai/rocm/": {
-      "views": 1
+      "views": 2
     },
     "/ai/session1-esg-patent-startup-innovation/": {
       "views": 1
@@ -160,12 +160,15 @@
       "views": 1
     },
     "/ai/session6-energy-transition-esg-climate-finance/": {
-      "views": 2
+      "views": 1
     },
     "/ai/session7-sustainability-technology-capability/": {
       "views": 1
     },
     "/ai/switching-cost/": {
+      "views": 1
+    },
+    "/ai/verification/": {
       "views": 1
     },
     "/ai/vibe-coding-to-spec-coding/": {
@@ -187,13 +190,13 @@
       "views": 2
     },
     "/college-consulting/": {
-      "views": 5
+      "views": 4
     },
     "/college-reviews/": {
-      "views": 3
+      "views": 1
     },
     "/company-project-based-learning/": {
-      "views": 3
+      "views": 2
     },
     "/dev/claude-code-team-dashboard/": {
       "views": 1
@@ -244,7 +247,7 @@
       "views": 1
     },
     "/education/2026-university-innovation-support-plan/": {
-      "views": 3
+      "views": 4
     },
     "/education/academic-outcomes-ownership-governance/": {
       "views": 3
@@ -253,7 +256,7 @@
       "views": 1
     },
     "/education/advanced-industry-specialization-renewal/": {
-      "views": 2
+      "views": 3
     },
     "/education/advanced-training-learning-evidence/": {
       "views": 1
@@ -316,7 +319,7 @@
       "views": 1
     },
     "/education/anchor-shared-university-operating-model/": {
-      "views": 3
+      "views": 2
     },
     "/education/anchor-superregional-talent-2026/": {
       "views": 1
@@ -325,7 +328,7 @@
       "views": 3
     },
     "/education/arwu-award-research-governance/": {
-      "views": 2
+      "views": 3
     },
     "/education/basic-education-statistics-university-structure/": {
       "views": 2
@@ -346,7 +349,7 @@
       "views": 1
     },
     "/education/busan-anchor-open-uic/": {
-      "views": 2
+      "views": 3
     },
     "/education/busan-anchor-youth-retention/": {
       "views": 1
@@ -373,7 +376,7 @@
       "views": 1
     },
     "/education/chungnam-anchor-operating-model/": {
-      "views": 2
+      "views": 3
     },
     "/education/chunhae-yoga-degree-wellness-strategy/": {
       "views": 1
@@ -463,7 +466,7 @@
       "views": 1
     },
     "/education/global-faculty-joint-appointment/": {
-      "views": 4
+      "views": 1
     },
     "/education/global-talent-settlement-university-strategy/": {
       "views": 1
@@ -481,10 +484,10 @@
       "views": 1
     },
     "/education/gwangju-anchor-incentive-allocation/": {
-      "views": 2
+      "views": 3
     },
     "/education/gwangju-anchor-s-grade-operating-model-2026/": {
-      "views": 2
+      "views": 3
     },
     "/education/gwangju-anchor-s-grade-operating-model/": {
       "views": 1
@@ -496,7 +499,7 @@
       "views": 1
     },
     "/education/gyeongnam-lifelong-education-hub/": {
-      "views": 2
+      "views": 1
     },
     "/education/hallym-innovation-operating-model-2026/": {
       "views": 1
@@ -529,13 +532,13 @@
       "views": 1
     },
     "/education/jeiu-anchor-lifelong-college/": {
-      "views": 2
+      "views": 3
     },
     "/education/jeju-rise-anchor-learncation-strategy/": {
       "views": 1
     },
     "/education/jeonnam-medical-school-plan-governance/": {
-      "views": 2
+      "views": 3
     },
     "/education/job-competency/": {
       "views": 1
@@ -568,7 +571,7 @@
       "views": 1
     },
     "/education/kangwon-campus-innovation-park/": {
-      "views": 2
+      "views": 1
     },
     "/education/kangwon-gangneung-campus-rise-industry-portfolio-2026/": {
       "views": 1
@@ -580,13 +583,13 @@
       "views": 1
     },
     "/education/keimyung-culture-college-rise-healthcare-2026/": {
-      "views": 1
+      "views": 2
     },
     "/education/kentech-organization-issues-2026/": {
       "views": 1
     },
     "/education/kmooc-financial-literacy-credit-design/": {
-      "views": 2
+      "views": 1
     },
     "/education/kongju-florida-hipergator-ai-infra/": {
       "views": 1
@@ -625,7 +628,7 @@
       "views": 1
     },
     "/education/migrant-student-visa-pathway/": {
-      "views": 2
+      "views": 1
     },
     "/education/mokpo-sunchon-medical-school-governance/": {
       "views": 1
@@ -670,7 +673,7 @@
       "views": 1
     },
     "/education/postdoc-legal-status-university-operating-model-2026/": {
-      "views": 2
+      "views": 4
     },
     "/education/practical-training/": {
       "views": 1
@@ -682,7 +685,7 @@
       "views": 2
     },
     "/education/pro-college-airport-anchor-operating-model/": {
-      "views": 2
+      "views": 3
     },
     "/education/reflective-thinking/": {
       "views": 1
@@ -727,6 +730,9 @@
       "views": 1
     },
     "/education/sanhakyeon-expo-operating-model/": {
+      "views": 1
+    },
+    "/education/scaffolding/": {
       "views": 1
     },
     "/education/scholarship-to-learning-continuity/": {
@@ -858,6 +864,9 @@
     "/education/데이터-기반-대학경영/": {
       "views": 1
     },
+    "/education/디지털-트윈-실습/": {
+      "views": 1
+    },
     "/education/사업-포트폴리오/": {
       "views": 1
     },
@@ -865,6 +874,9 @@
       "views": 1
     },
     "/education/성과관리/": {
+      "views": 1
+    },
+    "/education/성과평가/": {
       "views": 1
     },
     "/education/실행-구조/": {
@@ -913,7 +925,7 @@
       "views": 1
     },
     "/graph/": {
-      "views": 2
+      "views": 1
     },
     "/gyeonggi-five-regions/": {
       "views": 1
@@ -1215,6 +1227,9 @@
     "/running/2026-06-07-trail-running-training-log/": {
       "views": 1
     },
+    "/running/2026-06-12-trail-running-training-log/": {
+      "views": 1
+    },
     "/running/2026-06-17-transjeju-60k-gpx-analysis/": {
       "views": 2
     },
@@ -1233,9 +1248,6 @@
     "/settlement-rate/": {
       "views": 1
     },
-    "/student-portfolio/": {
-      "views": 2
-    },
     "/tags/": {
       "views": 3
     },
@@ -1245,6 +1257,9 @@
     "/tags/ai-dx/": {
       "views": 1
     },
+    "/tags/ai-리터러시/": {
+      "views": 1
+    },
     "/tags/ai-인재양성/": {
       "views": 1
     },
@@ -1252,6 +1267,9 @@
       "views": 4
     },
     "/tags/aid전환/": {
+      "views": 1
+    },
+    "/tags/ai거버넌스/": {
       "views": 1
     },
     "/tags/ai교육/": {
@@ -1266,6 +1284,9 @@
     "/tags/ai디자인센터/": {
       "views": 1
     },
+    "/tags/ai리스크관리/": {
+      "views": 1
+    },
     "/tags/ai보안/": {
       "views": 1
     },
@@ -1276,6 +1297,12 @@
       "views": 1
     },
     "/tags/ai안전/": {
+      "views": 1
+    },
+    "/tags/ai에이전트/": {
+      "views": 1
+    },
+    "/tags/ai워크스테이션/": {
       "views": 1
     },
     "/tags/ai위험관리/": {
@@ -1326,20 +1353,17 @@
     "/tags/ax대학원/": {
       "views": 1
     },
+    "/tags/ax혁신대학/": {
+      "views": 1
+    },
     "/tags/b2b/": {
       "views": 1
     },
-    "/tags/carbon-emissions/": {
-      "views": 1
-    },
-    "/tags/chatgpt-work/": {
-      "views": 1
-    },
     "/tags/ci-cd/": {
-      "views": 2
+      "views": 1
     },
     "/tags/claude-code/": {
-      "views": 2
+      "views": 1
     },
     "/tags/climate-finance/": {
       "views": 1
@@ -1362,26 +1386,14 @@
     "/tags/digital-trade/": {
       "views": 1
     },
-    "/tags/digital-transformation/": {
-      "views": 1
-    },
     "/tags/d등급/": {
-      "views": 1
-    },
-    "/tags/energy-transition/": {
-      "views": 1
-    },
-    "/tags/export-resilience/": {
-      "views": 1
-    },
-    "/tags/g-lamp/": {
       "views": 1
     },
     "/tags/g7/": {
       "views": 1
     },
     "/tags/garry-tan/": {
-      "views": 2
+      "views": 1
     },
     "/tags/geminirobotics2/": {
       "views": 1
@@ -1392,17 +1404,11 @@
     "/tags/gou컨소시엄/": {
       "views": 1
     },
-    "/tags/green-innovation/": {
-      "views": 1
-    },
-    "/tags/hrd/": {
+    "/tags/gpt6astra/": {
       "views": 1
     },
     "/tags/hstech/": {
       "views": 3
-    },
-    "/tags/intellectual-capital/": {
-      "views": 1
     },
     "/tags/just-transition/": {
       "views": 1
@@ -1422,9 +1428,6 @@
     "/tags/low-altitude-economy/": {
       "views": 1
     },
-    "/tags/markdown-hangul/": {
-      "views": 1
-    },
     "/tags/market/": {
       "views": 1
     },
@@ -1432,7 +1435,7 @@
       "views": 1
     },
     "/tags/official-doc/": {
-      "views": 2
+      "views": 1
     },
     "/tags/project-management/": {
       "views": 1
@@ -1446,9 +1449,6 @@
     "/tags/studykorea300k/": {
       "views": 2
     },
-    "/tags/trail-running/": {
-      "views": 1
-    },
     "/tags/training-log/": {
       "views": 1
     },
@@ -1456,7 +1456,7 @@
       "views": 1
     },
     "/tags/web-app/": {
-      "views": 2
+      "views": 1
     },
     "/tags/working-poverty/": {
       "views": 1
@@ -1489,9 +1489,6 @@
       "views": 1
     },
     "/tags/공동활용/": {
-      "views": 1
-    },
-    "/tags/공익기금/": {
       "views": 1
     },
     "/tags/광주앵커/": {
@@ -1584,19 +1581,16 @@
     "/tags/대학원/": {
       "views": 1
     },
-    "/tags/대학원교육/": {
+    "/tags/대학특성화/": {
       "views": 1
     },
-    "/tags/대학특성화/": {
+    "/tags/도시과학/": {
       "views": 1
     },
     "/tags/등록금심의위원회/": {
       "views": 1
     },
     "/tags/디지털새싹/": {
-      "views": 1
-    },
-    "/tags/루프엔지니어링/": {
       "views": 1
     },
     "/tags/맥미니/": {
@@ -1626,7 +1620,13 @@
     "/tags/부트캠프/": {
       "views": 1
     },
+    "/tags/블록펀딩/": {
+      "views": 1
+    },
     "/tags/서울대10개만들기/": {
+      "views": 1
+    },
+    "/tags/서울시립대학교/": {
       "views": 1
     },
     "/tags/선행학습인정/": {
@@ -1657,6 +1657,9 @@
       "views": 1
     },
     "/tags/아주대학교/": {
+      "views": 1
+    },
+    "/tags/애플/": {
       "views": 1
     },
     "/tags/양성평등/": {
@@ -1719,9 +1722,6 @@
     "/tags/충남/": {
       "views": 1
     },
-    "/tags/캡스톤디자인/": {
-      "views": 1
-    },
     "/tags/컨퍼런스/": {
       "views": 1
     },
@@ -1729,9 +1729,6 @@
       "views": 1
     },
     "/tags/폐교활용/": {
-      "views": 1
-    },
-    "/tags/프로젝트기반학습/": {
       "views": 1
     },
     "/tags/프롬프트/": {
