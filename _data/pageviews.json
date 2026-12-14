@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T13:14:13.713713+00:00",
+    "generated_at": "2026-12-14T13:54:13.767741+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 142
+      "views": 146
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -77,6 +77,9 @@
     },
     "/ai/ai-tutor/": {
       "views": 1
+    },
+    "/ai/ai-workstation-finetuning-mac-studio-dgx-spark-ryzen-ai-max/": {
+      "views": 2
     },
     "/ai/apple-memory-exit-strategy-nasdaq-memory-selloff/": {
       "views": 1
@@ -205,7 +208,7 @@
       "views": 1
     },
     "/dev/macos/sidecarpatcher/": {
-      "views": 4
+      "views": 2
     },
     "/dev/markdown-hangul/part-1/": {
       "views": 1
@@ -241,7 +244,7 @@
       "views": 1
     },
     "/digital-garden-concept/": {
-      "views": 1
+      "views": 3
     },
     "/education/2026-06-23-adiga-check-routine/": {
       "views": 1
@@ -882,6 +885,9 @@
     "/education/실행-구조/": {
       "views": 1
     },
+    "/education/연계투자/": {
+      "views": 1
+    },
     "/education/자율혁신계획/": {
       "views": 1
     },
@@ -904,6 +910,9 @@
       "views": 1
     },
     "/education/학생성공/": {
+      "views": 1
+    },
+    "/education/해외인재/": {
       "views": 1
     },
     "/education/현장실습/": {
@@ -1132,7 +1141,7 @@
       "views": 2
     },
     "/macos/pip_install/": {
-      "views": 3
+      "views": 2
     },
     "/macos/tidal-dl/": {
       "views": 2
@@ -1150,6 +1159,9 @@
       "views": 1
     },
     "/notes/ai-코딩/": {
+      "views": 1
+    },
+    "/notes/k연어/": {
       "views": 1
     },
     "/notes/pbl/": {
@@ -1257,6 +1269,9 @@
     "/tags/ai-dx/": {
       "views": 1
     },
+    "/tags/ai-공동구독/": {
+      "views": 1
+    },
     "/tags/ai-리터러시/": {
       "views": 1
     },
@@ -1287,6 +1302,9 @@
     "/tags/ai리스크관리/": {
       "views": 1
     },
+    "/tags/ai리터러시/": {
+      "views": 1
+    },
     "/tags/ai보안/": {
       "views": 1
     },
@@ -1303,7 +1321,7 @@
       "views": 1
     },
     "/tags/ai워크스테이션/": {
-      "views": 1
+      "views": 2
     },
     "/tags/ai위험관리/": {
       "views": 1
@@ -1323,6 +1341,9 @@
     "/tags/ai인재양성/": {
       "views": 1
     },
+    "/tags/ai인프라/": {
+      "views": 1
+    },
     "/tags/ai인플레이션/": {
       "views": 1
     },
@@ -1330,6 +1351,12 @@
       "views": 1
     },
     "/tags/ai중심대학/": {
+      "views": 1
+    },
+    "/tags/ai코딩/": {
+      "views": 1
+    },
+    "/tags/ai튜터/": {
       "views": 1
     },
     "/tags/ai평가/": {
@@ -1362,9 +1389,6 @@
     "/tags/ci-cd/": {
       "views": 1
     },
-    "/tags/claude-code/": {
-      "views": 1
-    },
     "/tags/climate-finance/": {
       "views": 1
     },
@@ -1380,19 +1404,10 @@
     "/tags/dgxspark/": {
       "views": 1
     },
-    "/tags/digital-infrastructure/": {
-      "views": 1
-    },
-    "/tags/digital-trade/": {
-      "views": 1
-    },
     "/tags/d등급/": {
       "views": 1
     },
     "/tags/g7/": {
-      "views": 1
-    },
-    "/tags/garry-tan/": {
       "views": 1
     },
     "/tags/geminirobotics2/": {
@@ -1414,6 +1429,9 @@
       "views": 1
     },
     "/tags/k-mooc/": {
+      "views": 1
+    },
+    "/tags/k뷰티/": {
       "views": 1
     },
     "/tags/k연어/": {
@@ -1443,9 +1461,6 @@
     "/tags/public-leadership/": {
       "views": 1
     },
-    "/tags/renewable-energy/": {
-      "views": 1
-    },
     "/tags/studykorea300k/": {
       "views": 2
     },
@@ -1471,7 +1486,7 @@
       "views": 1
     },
     "/tags/경동대학교/": {
-      "views": 1
+      "views": 2
     },
     "/tags/고교대학연계/": {
       "views": 1
@@ -1551,13 +1566,7 @@
     "/tags/기숙사/": {
       "views": 1
     },
-    "/tags/나노디그리/": {
-      "views": 1
-    },
     "/tags/네이버/": {
-      "views": 1
-    },
-    "/tags/노동전환/": {
       "views": 1
     },
     "/tags/대입/": {
@@ -1596,9 +1605,6 @@
     "/tags/맥미니/": {
       "views": 1
     },
-    "/tags/메타인지/": {
-      "views": 1
-    },
     "/tags/멘토링/": {
       "views": 1
     },
@@ -1609,7 +1615,7 @@
       "views": 1
     },
     "/tags/미래인재성장자금/": {
-      "views": 1
+      "views": 2
     },
     "/tags/미래차/": {
       "views": 1
@@ -1627,7 +1633,7 @@
       "views": 1
     },
     "/tags/서울시립대학교/": {
-      "views": 1
+      "views": 2
     },
     "/tags/선행학습인정/": {
       "views": 1
@@ -1645,9 +1651,6 @@
       "views": 1
     },
     "/tags/시각디자인/": {
-      "views": 1
-    },
-    "/tags/신입육성/": {
       "views": 1
     },
     "/tags/싱가포르/": {
@@ -1701,6 +1704,9 @@
     "/tags/지방국립대/": {
       "views": 1
     },
+    "/tags/지역인재/": {
+      "views": 1
+    },
     "/tags/지역인재양성/": {
       "views": 1
     },
@@ -1714,6 +1720,9 @@
       "views": 1
     },
     "/tags/첨단산업인재양성/": {
+      "views": 1
+    },
+    "/tags/청년도약/": {
       "views": 1
     },
     "/tags/청년인턴/": {
@@ -1849,7 +1858,7 @@
       "views": 2
     },
     "/welcome-to-ai/": {
-      "views": 2
+      "views": 3
     },
     "/welcome-to-dev/": {
       "views": 1
