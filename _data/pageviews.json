@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-14T13:54:13.767741+00:00",
+    "generated_at": "2026-12-15T19:27:17.191324+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 146
+      "views": 145
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -33,59 +33,23 @@
     "/ai/": {
       "views": 1
     },
-    "/ai/agentic-ai-governance-runtime-control/": {
-      "views": 1
-    },
-    "/ai/ai-agent-intern-or-dangerous-contractor/": {
-      "views": 1
-    },
-    "/ai/ai-agent-responsibility-bottleneck/": {
-      "views": 1
-    },
     "/ai/ai-agent-robot-arm-responsibility/": {
-      "views": 1
-    },
-    "/ai/ai-agent-stop-conditions/": {
       "views": 1
     },
     "/ai/ai-consulting-deployment/": {
       "views": 3
     },
-    "/ai/ai-fermat-math-understanding/": {
-      "views": 1
-    },
-    "/ai/ai-goes-to-work/": {
-      "views": 1
-    },
-    "/ai/ai-hacking-shinhan-bank-artex/": {
-      "views": 1
-    },
     "/ai/ai-junior-work-learning/": {
       "views": 1
     },
-    "/ai/ai-learning-assessment/": {
-      "views": 1
-    },
     "/ai/ai-productivity-conference-synthesis/": {
-      "views": 4
-    },
-    "/ai/ai-slop-human-responsibility/": {
-      "views": 1
+      "views": 3
     },
     "/ai/ai-took-easy-work-first/": {
       "views": 1
     },
-    "/ai/ai-tutor/": {
-      "views": 1
-    },
     "/ai/ai-workstation-finetuning-mac-studio-dgx-spark-ryzen-ai-max/": {
       "views": 2
-    },
-    "/ai/apple-memory-exit-strategy-nasdaq-memory-selloff/": {
-      "views": 1
-    },
-    "/ai/big-data-ai-world-2026-agent-operations/": {
-      "views": 1
     },
     "/ai/chatbot-to-judgment-api-jev/": {
       "views": 2
@@ -102,34 +66,16 @@
     "/ai/finetuning/": {
       "views": 1
     },
-    "/ai/gemini-robotics-2-physical-ai/": {
-      "views": 1
-    },
     "/ai/generative-ai-privacy-guide-2026/": {
       "views": 2
     },
-    "/ai/google-saif-ai-security-framework-2026/": {
-      "views": 1
-    },
-    "/ai/heyling-day1/": {
-      "views": 2
-    },
-    "/ai/heyling-day2/": {
-      "views": 1
-    },
     "/ai/hyundai-autonomous-data-flywheel/": {
-      "views": 2
+      "views": 1
     },
     "/ai/hyundai-ax-proper-ai-use/": {
       "views": 2
     },
     "/ai/karpathy-llm-wiki-digital-garden/": {
-      "views": 2
-    },
-    "/ai/manufacturing-ai-agent-frame-process/": {
-      "views": 1
-    },
-    "/ai/markdown-is-an-employee-yc/": {
       "views": 1
     },
     "/ai/memory-supply-chain/": {
@@ -141,34 +87,13 @@
     "/ai/prompt-training-work-redesign/": {
       "views": 2
     },
-    "/ai/reflect-with-claude-ai-fluency/": {
-      "views": 1
-    },
     "/ai/rocm/": {
-      "views": 2
+      "views": 1
     },
     "/ai/session1-esg-patent-startup-innovation/": {
       "views": 1
     },
     "/ai/session2-ai-green-trade-low-altitude-economy/": {
-      "views": 1
-    },
-    "/ai/session3-ai-standards-cbam/": {
-      "views": 1
-    },
-    "/ai/session4-ai-digital-transformation-productivity/": {
-      "views": 1
-    },
-    "/ai/session5-technology-leadership-working-poverty/": {
-      "views": 1
-    },
-    "/ai/session6-energy-transition-esg-climate-finance/": {
-      "views": 1
-    },
-    "/ai/session7-sustainability-technology-capability/": {
-      "views": 1
-    },
-    "/ai/switching-cost/": {
       "views": 1
     },
     "/ai/verification/": {
@@ -180,12 +105,6 @@
     "/ai/why-ai-managed-wiki-rots/": {
       "views": 2
     },
-    "/ai/will-ai-remove-middle-managers/": {
-      "views": 1
-    },
-    "/backlink/": {
-      "views": 1
-    },
     "/cc2ca897-9083-4fd2-b628-52cef95d50a3/": {
       "views": 1
     },
@@ -193,7 +112,7 @@
       "views": 2
     },
     "/college-consulting/": {
-      "views": 4
+      "views": 3
     },
     "/college-reviews/": {
       "views": 1
@@ -201,7 +120,7 @@
     "/company-project-based-learning/": {
       "views": 2
     },
-    "/dev/claude-code-team-dashboard/": {
+    "/daily/": {
       "views": 1
     },
     "/dev/macos/Safari-to-Chrome/": {
@@ -226,9 +145,6 @@
       "views": 1
     },
     "/dev/marp-editor/devlog-3/": {
-      "views": 1
-    },
-    "/dev/stats-method/": {
       "views": 1
     },
     "/dev/stats-method/deployment/": {
@@ -421,7 +337,7 @@
       "views": 1
     },
     "/education/dit-anchor-local-commerce-creator-strategy/": {
-      "views": 1
+      "views": 2
     },
     "/education/dong-eui-anchor-operating-model-2026/": {
       "views": 1
@@ -433,13 +349,13 @@
       "views": 1
     },
     "/education/education-basic-statistics-operating-model-2026/": {
-      "views": 2
+      "views": 3
     },
     "/education/education-finance-future-fund/": {
       "views": 3
     },
     "/education/education-innovation-regional-pathways/": {
-      "views": 1
+      "views": 2
     },
     "/education/education-oda-local-ownership/": {
       "views": 2
@@ -547,7 +463,7 @@
       "views": 1
     },
     "/education/joint-curriculum/": {
-      "views": 1
+      "views": 2
     },
     "/education/joint-r-and-d/": {
       "views": 1
@@ -685,7 +601,7 @@
       "views": 1
     },
     "/education/private-university-specialization-strategy-2026/": {
-      "views": 2
+      "views": 1
     },
     "/education/pro-college-airport-anchor-operating-model/": {
       "views": 3
@@ -930,9 +846,6 @@
     "/g7-gx-industry-axis/": {
       "views": 4
     },
-    "/gaia/": {
-      "views": 1
-    },
     "/graph/": {
       "views": 1
     },
@@ -1030,7 +943,7 @@
       "views": 1
     },
     "/investing/2026-11-11-us/": {
-      "views": 2
+      "views": 1
     },
     "/investing/2026-11-12-korea/": {
       "views": 1
@@ -1116,26 +1029,14 @@
     "/investing/2026-12-02-us/": {
       "views": 1
     },
-    "/investing/csi300/": {
-      "views": 1
-    },
     "/investing/djia/": {
       "views": 1
     },
-    "/investing/hsi/": {
-      "views": 1
-    },
     "/investing/hstech/": {
-      "views": 2
-    },
-    "/investing/spx/": {
-      "views": 1
-    },
-    "/kmedi/": {
       "views": 1
     },
     "/macos/application10/": {
-      "views": 3
+      "views": 2
     },
     "/macos/mac-util/": {
       "views": 2
@@ -1145,9 +1046,6 @@
     },
     "/macos/tidal-dl/": {
       "views": 2
-    },
-    "/microdegree/": {
-      "views": 1
     },
     "/notes/5극3특-공유대학/": {
       "views": 1
@@ -1162,7 +1060,7 @@
       "views": 1
     },
     "/notes/k연어/": {
-      "views": 1
+      "views": 2
     },
     "/notes/pbl/": {
       "views": 2
@@ -1225,12 +1123,6 @@
       "views": 1
     },
     "/overseas-employment/": {
-      "views": 1
-    },
-    "/rag/": {
-      "views": 1
-    },
-    "/rise/": {
       "views": 1
     },
     "/running/2026-05-31-trail-running-training-log/": {
@@ -1360,7 +1252,7 @@
       "views": 1
     },
     "/tags/ai평가/": {
-      "views": 1
+      "views": 2
     },
     "/tags/ai플러스x/": {
       "views": 1
@@ -1387,9 +1279,6 @@
       "views": 1
     },
     "/tags/ci-cd/": {
-      "views": 1
-    },
-    "/tags/climate-finance/": {
       "views": 1
     },
     "/tags/csi300/": {
@@ -1443,9 +1332,6 @@
     "/tags/linc3-0/": {
       "views": 1
     },
-    "/tags/low-altitude-economy/": {
-      "views": 1
-    },
     "/tags/market/": {
       "views": 1
     },
@@ -1455,26 +1341,8 @@
     "/tags/official-doc/": {
       "views": 1
     },
-    "/tags/project-management/": {
-      "views": 1
-    },
-    "/tags/public-leadership/": {
-      "views": 1
-    },
     "/tags/studykorea300k/": {
       "views": 2
-    },
-    "/tags/training-log/": {
-      "views": 1
-    },
-    "/tags/ultimatum-game/": {
-      "views": 1
-    },
-    "/tags/web-app/": {
-      "views": 1
-    },
-    "/tags/working-poverty/": {
-      "views": 1
     },
     "/tags/가야대/": {
       "views": 2
@@ -1494,13 +1362,10 @@
     "/tags/고교학점제/": {
       "views": 1
     },
-    "/tags/고등교육예산/": {
+    "/tags/고등교육법/": {
       "views": 1
     },
     "/tags/공동교육과정/": {
-      "views": 1
-    },
-    "/tags/공동학위/": {
       "views": 1
     },
     "/tags/공동활용/": {
@@ -1566,7 +1431,13 @@
     "/tags/기숙사/": {
       "views": 1
     },
+    "/tags/나스닥/": {
+      "views": 1
+    },
     "/tags/네이버/": {
+      "views": 1
+    },
+    "/tags/노동전환/": {
       "views": 1
     },
     "/tags/대입/": {
@@ -1594,7 +1465,7 @@
       "views": 1
     },
     "/tags/도시과학/": {
-      "views": 1
+      "views": 2
     },
     "/tags/등록금심의위원회/": {
       "views": 1
@@ -1603,9 +1474,6 @@
       "views": 1
     },
     "/tags/맥미니/": {
-      "views": 1
-    },
-    "/tags/멘토링/": {
       "views": 1
     },
     "/tags/목원대학교/": {
@@ -1620,6 +1488,9 @@
     "/tags/미래차/": {
       "views": 1
     },
+    "/tags/박사후연구원/": {
+      "views": 1
+    },
     "/tags/베트남/": {
       "views": 1
     },
@@ -1627,9 +1498,6 @@
       "views": 1
     },
     "/tags/블록펀딩/": {
-      "views": 1
-    },
-    "/tags/서울대10개만들기/": {
       "views": 1
     },
     "/tags/서울시립대학교/": {
@@ -1677,9 +1545,6 @@
     "/tags/역량평가/": {
       "views": 1
     },
-    "/tags/연구성과/": {
-      "views": 1
-    },
     "/tags/연구성과관리/": {
       "views": 1
     },
@@ -1696,6 +1561,9 @@
       "views": 1
     },
     "/tags/인문주간/": {
+      "views": 1
+    },
+    "/tags/인지부하/": {
       "views": 1
     },
     "/tags/정보보호/": {
@@ -1719,6 +1587,9 @@
     "/tags/질관리/": {
       "views": 1
     },
+    "/tags/첨단산업-특성화대학/": {
+      "views": 1
+    },
     "/tags/첨단산업인재양성/": {
       "views": 1
     },
@@ -1726,9 +1597,6 @@
       "views": 1
     },
     "/tags/청년인턴/": {
-      "views": 1
-    },
-    "/tags/충남/": {
       "views": 1
     },
     "/tags/컨퍼런스/": {
@@ -1741,6 +1609,9 @@
       "views": 1
     },
     "/tags/프롬프트/": {
+      "views": 1
+    },
+    "/tags/학문후속세대/": {
       "views": 1
     },
     "/tags/학생성공/": {
@@ -1759,6 +1630,9 @@
       "views": 1
     },
     "/tags/학업지속/": {
+      "views": 1
+    },
+    "/tags/현대자동차/": {
       "views": 1
     },
     "/theory/ablation-study/": {
@@ -1789,52 +1663,37 @@
       "views": 1
     },
     "/theory/fine-tuning/": {
-      "views": 2
+      "views": 1
     },
     "/theory/flesch-kincaid-grade-level/": {
-      "views": 2
+      "views": 1
     },
     "/theory/gsm8k/": {
-      "views": 4
+      "views": 3
     },
     "/theory/hpt/": {
-      "views": 2
-    },
-    "/theory/hptbookreview0102/": {
       "views": 1
     },
     "/theory/hptbookreview0304/": {
-      "views": 2
-    },
-    "/theory/hptbookreview0506/": {
-      "views": 2
-    },
-    "/theory/hptbookreview0708/": {
-      "views": 1
-    },
-    "/theory/hptbookreview0910/": {
-      "views": 1
-    },
-    "/theory/hptbookreview1112/": {
       "views": 1
     },
     "/theory/hptbookreview1314/": {
-      "views": 2
+      "views": 1
     },
     "/theory/humaneval/": {
       "views": 1
     },
     "/theory/kobest/": {
-      "views": 3
+      "views": 4
     },
     "/theory/krashen-i1/": {
-      "views": 2
+      "views": 1
     },
     "/theory/lora/": {
       "views": 1
     },
     "/theory/mmlu/": {
-      "views": 2
+      "views": 1
     },
     "/theory/perplexity-ppl/": {
       "views": 1
@@ -1849,10 +1708,10 @@
       "views": 1
     },
     "/theory/theory/": {
-      "views": 2
+      "views": 1
     },
     "/theory/type-token-ratio-ttr/": {
-      "views": 2
+      "views": 1
     },
     "/theory/zpd/": {
       "views": 2
