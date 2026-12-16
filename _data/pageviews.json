@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T19:27:17.191324+00:00",
+    "generated_at": "2026-12-16T11:41:23.091334+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 145
+      "views": 149
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -385,7 +385,7 @@
       "views": 1
     },
     "/education/global-faculty-joint-appointment/": {
-      "views": 1
+      "views": 2
     },
     "/education/global-talent-settlement-university-strategy/": {
       "views": 1
@@ -1473,6 +1473,9 @@
     "/tags/디지털새싹/": {
       "views": 1
     },
+    "/tags/디지털트윈/": {
+      "views": 1
+    },
     "/tags/맥미니/": {
       "views": 1
     },
@@ -1566,6 +1569,9 @@
     "/tags/인지부하/": {
       "views": 1
     },
+    "/tags/일론머스크/": {
+      "views": 1
+    },
     "/tags/정보보호/": {
       "views": 1
     },
@@ -1630,6 +1636,9 @@
       "views": 1
     },
     "/tags/학업지속/": {
+      "views": 1
+    },
+    "/tags/항공방산/": {
       "views": 1
     },
     "/tags/현대자동차/": {
