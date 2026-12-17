@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T11:41:23.091334+00:00",
+    "generated_at": "2026-12-17T05:41:12.273338+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 149
+      "views": 146
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -33,29 +33,20 @@
     "/ai/": {
       "views": 1
     },
-    "/ai/ai-agent-robot-arm-responsibility/": {
-      "views": 1
-    },
     "/ai/ai-consulting-deployment/": {
-      "views": 3
+      "views": 1
     },
     "/ai/ai-junior-work-learning/": {
       "views": 1
     },
     "/ai/ai-productivity-conference-synthesis/": {
-      "views": 3
-    },
-    "/ai/ai-took-easy-work-first/": {
-      "views": 1
+      "views": 2
     },
     "/ai/ai-workstation-finetuning-mac-studio-dgx-spark-ryzen-ai-max/": {
-      "views": 2
+      "views": 9
     },
     "/ai/chatbot-to-judgment-api-jev/": {
       "views": 2
-    },
-    "/ai/chatgpt-desktop-codex-work-os/": {
-      "views": 1
     },
     "/ai/claude-code-domain-expertise/": {
       "views": 1
@@ -68,9 +59,6 @@
     },
     "/ai/generative-ai-privacy-guide-2026/": {
       "views": 2
-    },
-    "/ai/hyundai-autonomous-data-flywheel/": {
-      "views": 1
     },
     "/ai/hyundai-ax-proper-ai-use/": {
       "views": 2
@@ -85,15 +73,15 @@
       "views": 1
     },
     "/ai/prompt-training-work-redesign/": {
-      "views": 2
+      "views": 1
+    },
+    "/ai/reflect-with-claude-ai-fluency/": {
+      "views": 1
     },
     "/ai/rocm/": {
       "views": 1
     },
     "/ai/session1-esg-patent-startup-innovation/": {
-      "views": 1
-    },
-    "/ai/session2-ai-green-trade-low-altitude-economy/": {
       "views": 1
     },
     "/ai/verification/": {
@@ -112,7 +100,7 @@
       "views": 2
     },
     "/college-consulting/": {
-      "views": 3
+      "views": 1
     },
     "/college-reviews/": {
       "views": 1
@@ -181,6 +169,9 @@
       "views": 1
     },
     "/education/ai-academic-books-voucher-2026/": {
+      "views": 1
+    },
+    "/education/ai-basic-curriculum-major-redesign/": {
       "views": 1
     },
     "/education/ai-bootcamp-matchingday-operating-model/": {
@@ -301,7 +292,7 @@
       "views": 1
     },
     "/education/closed-school-regional-learning-hub/": {
-      "views": 1
+      "views": 2
     },
     "/education/cnu-kongju-integration-governance/": {
       "views": 1
@@ -316,7 +307,7 @@
       "views": 1
     },
     "/education/cybersecurity-ai-assessment-governance/": {
-      "views": 3
+      "views": 2
     },
     "/education/daegu-health-glocal-care/": {
       "views": 5
@@ -846,6 +837,9 @@
     "/g7-gx-industry-axis/": {
       "views": 4
     },
+    "/graduate-pathway-tracking/": {
+      "views": 1
+    },
     "/graph/": {
       "views": 1
     },
@@ -876,9 +870,6 @@
     "/investing/2026-09-30-korea/": {
       "views": 1
     },
-    "/investing/2026-10-01-korea/": {
-      "views": 1
-    },
     "/investing/2026-10-12-korea/": {
       "views": 1
     },
@@ -891,53 +882,20 @@
     "/investing/2026-10-29-us/": {
       "views": 1
     },
-    "/investing/2026-10-30-korea/": {
-      "views": 1
-    },
-    "/investing/2026-10-30-us/": {
-      "views": 1
-    },
-    "/investing/2026-11-02-korea/": {
-      "views": 1
-    },
-    "/investing/2026-11-02-us/": {
-      "views": 1
-    },
-    "/investing/2026-11-03-korea/": {
-      "views": 1
-    },
     "/investing/2026-11-03-us/": {
-      "views": 1
-    },
-    "/investing/2026-11-04-korea/": {
       "views": 1
     },
     "/investing/2026-11-04-us/": {
       "views": 1
     },
-    "/investing/2026-11-05-korea/": {
-      "views": 1
-    },
     "/investing/2026-11-05-us/": {
-      "views": 1
-    },
-    "/investing/2026-11-06-korea/": {
-      "views": 1
-    },
-    "/investing/2026-11-06-us/": {
       "views": 1
     },
     "/investing/2026-11-09-korea/": {
       "views": 2
     },
-    "/investing/2026-11-09-us/": {
-      "views": 1
-    },
-    "/investing/2026-11-10-korea/": {
-      "views": 1
-    },
     "/investing/2026-11-10-us/": {
-      "views": 3
+      "views": 2
     },
     "/investing/2026-11-11-korea/": {
       "views": 1
@@ -1027,6 +985,9 @@
       "views": 1
     },
     "/investing/2026-12-02-us/": {
+      "views": 1
+    },
+    "/investing/2026-12-11-korea/": {
       "views": 1
     },
     "/investing/djia/": {
@@ -1171,7 +1132,7 @@
       "views": 1
     },
     "/tags/ai/": {
-      "views": 4
+      "views": 2
     },
     "/tags/aid전환/": {
       "views": 1
@@ -1263,6 +1224,9 @@
     "/tags/apec/": {
       "views": 1
     },
+    "/tags/arwu/": {
+      "views": 1
+    },
     "/tags/ax/": {
       "views": 1
     },
@@ -1288,7 +1252,7 @@
       "views": 1
     },
     "/tags/dev/": {
-      "views": 1
+      "views": 2
     },
     "/tags/dgxspark/": {
       "views": 1
@@ -1312,10 +1276,7 @@
       "views": 1
     },
     "/tags/hstech/": {
-      "views": 3
-    },
-    "/tags/just-transition/": {
-      "views": 1
+      "views": 4
     },
     "/tags/k-mooc/": {
       "views": 1
@@ -1363,6 +1324,9 @@
       "views": 1
     },
     "/tags/고등교육법/": {
+      "views": 1
+    },
+    "/tags/고등교육통계/": {
       "views": 1
     },
     "/tags/공동교육과정/": {
@@ -1431,6 +1395,9 @@
     "/tags/기숙사/": {
       "views": 1
     },
+    "/tags/기술사업화/": {
+      "views": 1
+    },
     "/tags/나스닥/": {
       "views": 1
     },
@@ -1474,6 +1441,9 @@
       "views": 1
     },
     "/tags/디지털트윈/": {
+      "views": 1
+    },
+    "/tags/마크다운쇼/": {
       "views": 1
     },
     "/tags/맥미니/": {
@@ -1534,6 +1504,9 @@
       "views": 1
     },
     "/tags/애플/": {
+      "views": 1
+    },
+    "/tags/앵커루트/": {
       "views": 1
     },
     "/tags/양성평등/": {
@@ -1608,10 +1581,16 @@
     "/tags/컨퍼런스/": {
       "views": 1
     },
+    "/tags/특성화대학/": {
+      "views": 1
+    },
     "/tags/평가설계/": {
       "views": 1
     },
     "/tags/폐교활용/": {
+      "views": 1
+    },
+    "/tags/프로젝트기반학습/": {
       "views": 1
     },
     "/tags/프롬프트/": {
@@ -1621,6 +1600,9 @@
       "views": 1
     },
     "/tags/학생성공/": {
+      "views": 1
+    },
+    "/tags/학생역량/": {
       "views": 1
     },
     "/tags/학생주거/": {
@@ -1641,7 +1623,13 @@
     "/tags/항공방산/": {
       "views": 1
     },
+    "/tags/항공산업/": {
+      "views": 1
+    },
     "/tags/현대자동차/": {
+      "views": 1
+    },
+    "/tags/현대자동차그룹/": {
       "views": 1
     },
     "/theory/ablation-study/": {
@@ -1656,32 +1644,14 @@
     "/theory/cohens-d/": {
       "views": 2
     },
-    "/theory/confidence/": {
-      "views": 1
-    },
-    "/theory/cross-entropy-loss/": {
-      "views": 1
-    },
-    "/theory/curriculum-learning/": {
-      "views": 1
-    },
     "/theory/ema-exponential-moving-average/": {
       "views": 1
     },
     "/theory/entropy/": {
       "views": 1
     },
-    "/theory/fine-tuning/": {
-      "views": 1
-    },
-    "/theory/flesch-kincaid-grade-level/": {
-      "views": 1
-    },
     "/theory/gsm8k/": {
       "views": 3
-    },
-    "/theory/hpt/": {
-      "views": 1
     },
     "/theory/hptbookreview0304/": {
       "views": 1
@@ -1695,9 +1665,6 @@
     "/theory/kobest/": {
       "views": 4
     },
-    "/theory/krashen-i1/": {
-      "views": 1
-    },
     "/theory/lora/": {
       "views": 1
     },
@@ -1707,28 +1674,10 @@
     "/theory/perplexity-ppl/": {
       "views": 1
     },
-    "/theory/qwen25/": {
-      "views": 1
-    },
-    "/theory/r4-obsidian/": {
-      "views": 1
-    },
-    "/theory/solar-107b/": {
-      "views": 1
-    },
-    "/theory/theory/": {
-      "views": 1
-    },
-    "/theory/type-token-ratio-ttr/": {
-      "views": 1
-    },
     "/theory/zpd/": {
-      "views": 2
+      "views": 1
     },
     "/welcome-to-ai/": {
-      "views": 3
-    },
-    "/welcome-to-dev/": {
       "views": 1
     },
     "/welcome-to-market-analysis/": {
