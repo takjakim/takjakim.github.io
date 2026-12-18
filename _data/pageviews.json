@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T05:41:12.273338+00:00",
+    "generated_at": "2026-12-18T05:08:16.861457+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 146
+      "views": 148
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -30,9 +30,6 @@
     "/about/": {
       "views": 3
     },
-    "/ai/": {
-      "views": 1
-    },
     "/ai/ai-consulting-deployment/": {
       "views": 1
     },
@@ -43,12 +40,9 @@
       "views": 2
     },
     "/ai/ai-workstation-finetuning-mac-studio-dgx-spark-ryzen-ai-max/": {
-      "views": 9
+      "views": 15
     },
     "/ai/chatbot-to-judgment-api-jev/": {
-      "views": 2
-    },
-    "/ai/claude-code-domain-expertise/": {
       "views": 1
     },
     "/ai/cuda/": {
@@ -58,7 +52,7 @@
       "views": 1
     },
     "/ai/generative-ai-privacy-guide-2026/": {
-      "views": 2
+      "views": 1
     },
     "/ai/hyundai-ax-proper-ai-use/": {
       "views": 2
@@ -66,22 +60,13 @@
     "/ai/karpathy-llm-wiki-digital-garden/": {
       "views": 1
     },
-    "/ai/memory-supply-chain/": {
-      "views": 1
-    },
     "/ai/mlx/": {
-      "views": 1
-    },
-    "/ai/prompt-training-work-redesign/": {
       "views": 1
     },
     "/ai/reflect-with-claude-ai-fluency/": {
       "views": 1
     },
     "/ai/rocm/": {
-      "views": 1
-    },
-    "/ai/session1-esg-patent-startup-innovation/": {
       "views": 1
     },
     "/ai/verification/": {
@@ -91,7 +76,7 @@
       "views": 1
     },
     "/ai/why-ai-managed-wiki-rots/": {
-      "views": 2
+      "views": 1
     },
     "/cc2ca897-9083-4fd2-b628-52cef95d50a3/": {
       "views": 1
@@ -339,6 +324,9 @@
     "/education/edtech-softlab-ax-operating-model-2026/": {
       "views": 1
     },
+    "/education/education-ai-ethics-human-review/": {
+      "views": 1
+    },
     "/education/education-basic-statistics-operating-model-2026/": {
       "views": 3
     },
@@ -526,7 +514,7 @@
       "views": 1
     },
     "/education/lifelong-learning-neighborhood-network/": {
-      "views": 2
+      "views": 1
     },
     "/education/lifelong-vocational-education/": {
       "views": 1
@@ -634,7 +622,7 @@
       "views": 1
     },
     "/education/robot-mobility-curriculum-consulting/": {
-      "views": 3
+      "views": 1
     },
     "/education/sanhak-mileage-student-pathway/": {
       "views": 1
@@ -649,7 +637,7 @@
       "views": 2
     },
     "/education/scnu-anchor-bburi-talent-pipeline-2026/": {
-      "views": 1
+      "views": 2
     },
     "/education/scnu-global-academy-pathway-2026/": {
       "views": 1
@@ -855,6 +843,9 @@
     "/investing/2026-03-06-us/": {
       "views": 1
     },
+    "/investing/2026-04-30-us/": {
+      "views": 1
+    },
     "/investing/2026-06-12-us/": {
       "views": 1
     },
@@ -867,40 +858,25 @@
     "/investing/2026-06-30-us/": {
       "views": 1
     },
+    "/investing/2026-07-17-us/": {
+      "views": 1
+    },
     "/investing/2026-09-30-korea/": {
       "views": 1
     },
     "/investing/2026-10-12-korea/": {
       "views": 1
     },
-    "/investing/2026-10-28-korea/": {
-      "views": 1
-    },
-    "/investing/2026-10-29-korea/": {
-      "views": 1
-    },
     "/investing/2026-10-29-us/": {
       "views": 1
     },
-    "/investing/2026-11-03-us/": {
-      "views": 1
-    },
-    "/investing/2026-11-04-us/": {
-      "views": 1
-    },
-    "/investing/2026-11-05-us/": {
-      "views": 1
-    },
     "/investing/2026-11-09-korea/": {
-      "views": 2
+      "views": 1
     },
     "/investing/2026-11-10-us/": {
       "views": 2
     },
     "/investing/2026-11-11-korea/": {
-      "views": 1
-    },
-    "/investing/2026-11-11-us/": {
       "views": 1
     },
     "/investing/2026-11-12-korea/": {
@@ -990,7 +966,10 @@
     "/investing/2026-12-11-korea/": {
       "views": 1
     },
-    "/investing/djia/": {
+    "/investing/2026-12-11-us/": {
+      "views": 1
+    },
+    "/investing/2026-12-15-us/": {
       "views": 1
     },
     "/investing/hstech/": {
@@ -1077,14 +1056,8 @@
     "/notes/혼합학습/": {
       "views": 1
     },
-    "/obsidian/": {
-      "views": 1
-    },
     "/opt-out/": {
-      "views": 1
-    },
-    "/overseas-employment/": {
-      "views": 1
+      "views": 2
     },
     "/running/2026-05-31-trail-running-training-log/": {
       "views": 1
@@ -1096,7 +1069,7 @@
       "views": 1
     },
     "/running/2026-06-17-transjeju-60k-gpx-analysis/": {
-      "views": 2
+      "views": 1
     },
     "/running/2026-06-17-transjeju-60k-training-plan/": {
       "views": 1
@@ -1105,9 +1078,6 @@
       "views": 1
     },
     "/running/트레일러닝-장비-체크리스트/": {
-      "views": 1
-    },
-    "/scholarships/": {
       "views": 1
     },
     "/settlement-rate/": {
@@ -1123,6 +1093,9 @@
       "views": 1
     },
     "/tags/ai-공동구독/": {
+      "views": 1
+    },
+    "/tags/ai-교육/": {
       "views": 1
     },
     "/tags/ai-리터러시/": {
@@ -1242,19 +1215,16 @@
     "/tags/b2b/": {
       "views": 1
     },
-    "/tags/ci-cd/": {
-      "views": 1
-    },
     "/tags/csi300/": {
       "views": 2
     },
     "/tags/cursor/": {
-      "views": 1
+      "views": 2
     },
     "/tags/dev/": {
       "views": 2
     },
-    "/tags/dgxspark/": {
+    "/tags/digitalgarden/": {
       "views": 1
     },
     "/tags/d등급/": {
@@ -1299,9 +1269,6 @@
     "/tags/oecd교육지표/": {
       "views": 1
     },
-    "/tags/official-doc/": {
-      "views": 1
-    },
     "/tags/studykorea300k/": {
       "views": 2
     },
@@ -1330,7 +1297,7 @@
       "views": 1
     },
     "/tags/공동교육과정/": {
-      "views": 1
+      "views": 2
     },
     "/tags/공동활용/": {
       "views": 1
@@ -1368,9 +1335,6 @@
     "/tags/교육투자/": {
       "views": 1
     },
-    "/tags/교육평가/": {
-      "views": 1
-    },
     "/tags/교육혁신선도지역/": {
       "views": 1
     },
@@ -1380,11 +1344,14 @@
     "/tags/국립대학/": {
       "views": 1
     },
+    "/tags/국립의학전문대학원/": {
+      "views": 1
+    },
     "/tags/국방ax/": {
       "views": 1
     },
     "/tags/국제공동연구/": {
-      "views": 2
+      "views": 1
     },
     "/tags/글로벌전남아카데미/": {
       "views": 1
@@ -1428,6 +1395,9 @@
     "/tags/대학원/": {
       "views": 1
     },
+    "/tags/대학전략/": {
+      "views": 1
+    },
     "/tags/대학특성화/": {
       "views": 1
     },
@@ -1446,9 +1416,6 @@
     "/tags/마크다운쇼/": {
       "views": 1
     },
-    "/tags/맥미니/": {
-      "views": 1
-    },
     "/tags/목원대학교/": {
       "views": 1
     },
@@ -1462,7 +1429,7 @@
       "views": 1
     },
     "/tags/박사후연구원/": {
-      "views": 1
+      "views": 2
     },
     "/tags/베트남/": {
       "views": 1
@@ -1513,9 +1480,6 @@
       "views": 1
     },
     "/tags/업무재설계/": {
-      "views": 1
-    },
-    "/tags/업무혁신/": {
       "views": 1
     },
     "/tags/역량평가/": {
@@ -1578,9 +1542,6 @@
     "/tags/청년인턴/": {
       "views": 1
     },
-    "/tags/컨퍼런스/": {
-      "views": 1
-    },
     "/tags/특성화대학/": {
       "views": 1
     },
@@ -1632,47 +1593,14 @@
     "/tags/현대자동차그룹/": {
       "views": 1
     },
-    "/theory/ablation-study/": {
-      "views": 1
-    },
-    "/theory/anova/": {
-      "views": 1
-    },
-    "/theory/chain-of-thought-cot/": {
-      "views": 1
-    },
     "/theory/cohens-d/": {
       "views": 2
     },
-    "/theory/ema-exponential-moving-average/": {
-      "views": 1
-    },
-    "/theory/entropy/": {
-      "views": 1
-    },
     "/theory/gsm8k/": {
-      "views": 3
-    },
-    "/theory/hptbookreview0304/": {
-      "views": 1
-    },
-    "/theory/hptbookreview1314/": {
-      "views": 1
-    },
-    "/theory/humaneval/": {
-      "views": 1
+      "views": 2
     },
     "/theory/kobest/": {
-      "views": 4
-    },
-    "/theory/lora/": {
-      "views": 1
-    },
-    "/theory/mmlu/": {
-      "views": 1
-    },
-    "/theory/perplexity-ppl/": {
-      "views": 1
+      "views": 3
     },
     "/theory/zpd/": {
       "views": 1
