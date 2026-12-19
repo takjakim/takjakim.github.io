@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T05:08:16.861457+00:00",
+    "generated_at": "2026-12-19T04:58:47.192575+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 148
+      "views": 152
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -20,6 +20,9 @@
     },
     "/24ed963a-83d3-4c33-9cfe-a65bac35a8e0/": {
       "views": 1
+    },
+    "/25b85524-4f59-46d8-ab51-2f223ada44af/": {
+      "views": 2
     },
     "/3f552952-3853-4382-9049-0a10b15fb92f/": {
       "views": 1
@@ -40,7 +43,7 @@
       "views": 2
     },
     "/ai/ai-workstation-finetuning-mac-studio-dgx-spark-ryzen-ai-max/": {
-      "views": 15
+      "views": 20
     },
     "/ai/chatbot-to-judgment-api-jev/": {
       "views": 1
@@ -51,11 +54,8 @@
     "/ai/finetuning/": {
       "views": 1
     },
-    "/ai/generative-ai-privacy-guide-2026/": {
-      "views": 1
-    },
     "/ai/hyundai-ax-proper-ai-use/": {
-      "views": 2
+      "views": 1
     },
     "/ai/karpathy-llm-wiki-digital-garden/": {
       "views": 1
@@ -78,6 +78,9 @@
     "/ai/why-ai-managed-wiki-rots/": {
       "views": 1
     },
+    "/b9070d5b-0cbe-4220-90f4-37f0b6587012/": {
+      "views": 2
+    },
     "/cc2ca897-9083-4fd2-b628-52cef95d50a3/": {
       "views": 1
     },
@@ -87,11 +90,11 @@
     "/college-consulting/": {
       "views": 1
     },
-    "/college-reviews/": {
-      "views": 1
-    },
     "/company-project-based-learning/": {
       "views": 2
+    },
+    "/d42613f8-645c-4563-bfb0-f2b053bdd5f3/": {
+      "views": 1
     },
     "/daily/": {
       "views": 1
@@ -112,7 +115,7 @@
       "views": 1
     },
     "/dev/marp-editor/devlog-1/": {
-      "views": 3
+      "views": 1
     },
     "/dev/marp-editor/devlog-2/": {
       "views": 1
@@ -134,6 +137,12 @@
     },
     "/digital-garden-concept/": {
       "views": 3
+    },
+    "/e9cdcd5c-4303-4252-ade5-9fefe5d5fa2e/": {
+      "views": 1
+    },
+    "/ecbe9753-eaaf-4e09-a9cf-07b271d22b24/": {
+      "views": 1
     },
     "/education/2026-06-23-adiga-check-routine/": {
       "views": 1
@@ -226,7 +235,7 @@
       "views": 3
     },
     "/education/basic-education-statistics-university-structure/": {
-      "views": 2
+      "views": 1
     },
     "/education/bio-bootcamp-gmp-assessment/": {
       "views": 1
@@ -556,7 +565,7 @@
       "views": 1
     },
     "/education/pharmacy-accreditation-operating-model/": {
-      "views": 2
+      "views": 1
     },
     "/education/pharmacy-accreditation-quality-control/": {
       "views": 1
@@ -565,7 +574,7 @@
       "views": 2
     },
     "/education/pknu-ax-innovation-college-strategy/": {
-      "views": 1
+      "views": 2
     },
     "/education/pnu-growth-engine-platform/": {
       "views": 1
@@ -607,6 +616,9 @@
       "views": 1
     },
     "/education/regional-university-tech-commercialization/": {
+      "views": 1
+    },
+    "/education/research-excellence-reuse-infrastructure/": {
       "views": 1
     },
     "/education/rise-governance-operating-model-2026/": {
@@ -823,7 +835,7 @@
       "views": 1
     },
     "/g7-gx-industry-axis/": {
-      "views": 4
+      "views": 3
     },
     "/graduate-pathway-tracking/": {
       "views": 1
@@ -835,7 +847,7 @@
       "views": 1
     },
     "/gyeonggi-rise/": {
-      "views": 2
+      "views": 1
     },
     "/investing/2026-02-13-korea/": {
       "views": 1
@@ -853,6 +865,9 @@
       "views": 1
     },
     "/investing/2026-06-23-korea/": {
+      "views": 1
+    },
+    "/investing/2026-06-26-us/": {
       "views": 1
     },
     "/investing/2026-06-30-us/": {
@@ -886,9 +901,6 @@
       "views": 1
     },
     "/investing/2026-11-13-korea/": {
-      "views": 1
-    },
-    "/investing/2026-11-13-us/": {
       "views": 1
     },
     "/investing/2026-11-16-korea/": {
@@ -982,7 +994,7 @@
       "views": 2
     },
     "/macos/pip_install/": {
-      "views": 2
+      "views": 1
     },
     "/macos/tidal-dl/": {
       "views": 2
@@ -1191,9 +1203,6 @@
     "/tags/ai플러스x/": {
       "views": 1
     },
-    "/tags/alienmind/": {
-      "views": 1
-    },
     "/tags/apec/": {
       "views": 1
     },
@@ -1318,7 +1327,7 @@
       "views": 2
     },
     "/tags/교육검색/": {
-      "views": 1
+      "views": 2
     },
     "/tags/교육과정-개발/": {
       "views": 1
@@ -1389,9 +1398,6 @@
     "/tags/대학규제혁신/": {
       "views": 1
     },
-    "/tags/대학리뷰/": {
-      "views": 1
-    },
     "/tags/대학원/": {
       "views": 1
     },
@@ -1428,6 +1434,9 @@
     "/tags/미래차/": {
       "views": 1
     },
+    "/tags/바이브코딩/": {
+      "views": 1
+    },
     "/tags/박사후연구원/": {
       "views": 2
     },
@@ -1462,7 +1471,7 @@
       "views": 1
     },
     "/tags/싱가포르/": {
-      "views": 2
+      "views": 1
     },
     "/tags/아주대/": {
       "views": 1
@@ -1479,9 +1488,6 @@
     "/tags/양성평등/": {
       "views": 1
     },
-    "/tags/업무재설계/": {
-      "views": 1
-    },
     "/tags/역량평가/": {
       "views": 1
     },
@@ -1492,6 +1498,9 @@
       "views": 1
     },
     "/tags/영재교육/": {
+      "views": 1
+    },
+    "/tags/이주배경학생/": {
       "views": 1
     },
     "/tags/인문교육/": {
@@ -1579,6 +1588,9 @@
       "views": 1
     },
     "/tags/학업지속/": {
+      "views": 1
+    },
+    "/tags/한림대학교/": {
       "views": 1
     },
     "/tags/항공방산/": {
