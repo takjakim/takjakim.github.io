@@ -1,19 +1,22 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T04:58:47.192575+00:00",
+    "generated_at": "2026-12-20T04:49:25.721568+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 152
+      "views": 157
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
     },
     "/09d90ebf-3095-473e-9e69-eb51cade9aca/": {
       "views": 1
+    },
+    "/1ee98b66-4487-4837-929b-c6e2f20e2ecf/": {
+      "views": 2
     },
     "/1f8bfe38-d924-4bd5-abc6-6cb2eee320f6/": {
       "views": 1
@@ -43,7 +46,7 @@
       "views": 2
     },
     "/ai/ai-workstation-finetuning-mac-studio-dgx-spark-ryzen-ai-max/": {
-      "views": 20
+      "views": 21
     },
     "/ai/chatbot-to-judgment-api-jev/": {
       "views": 1
@@ -92,6 +95,9 @@
     },
     "/company-project-based-learning/": {
       "views": 2
+    },
+    "/d07868ab-6bcb-4afb-a2b7-88f99ab251fe/": {
+      "views": 1
     },
     "/d42613f8-645c-4563-bfb0-f2b053bdd5f3/": {
       "views": 1
@@ -369,6 +375,9 @@
     "/education/gangwon-rise-startup-camp-operating-model/": {
       "views": 1
     },
+    "/education/gks-student-support-operating-model/": {
+      "views": 2
+    },
     "/education/glamp-research-hub-operating-model/": {
       "views": 1
     },
@@ -571,7 +580,7 @@
       "views": 1
     },
     "/education/physical-ai-shared-training-infrastructure/": {
-      "views": 2
+      "views": 1
     },
     "/education/pknu-ax-innovation-college-strategy/": {
       "views": 2
@@ -849,7 +858,13 @@
     "/gyeonggi-rise/": {
       "views": 1
     },
+    "/investing/2026-02-11-korea/": {
+      "views": 1
+    },
     "/investing/2026-02-13-korea/": {
+      "views": 1
+    },
+    "/investing/2026-02-23-us/": {
       "views": 1
     },
     "/investing/2026-03-06-us/": {
@@ -982,6 +997,9 @@
       "views": 1
     },
     "/investing/2026-12-15-us/": {
+      "views": 1
+    },
+    "/investing/2026-12-16-korea/": {
       "views": 1
     },
     "/investing/hstech/": {
@@ -1293,6 +1311,9 @@
     "/tags/경동대학교/": {
       "views": 2
     },
+    "/tags/계명문화대학교/": {
+      "views": 1
+    },
     "/tags/고교대학연계/": {
       "views": 1
     },
@@ -1360,6 +1381,9 @@
       "views": 1
     },
     "/tags/국제공동연구/": {
+      "views": 1
+    },
+    "/tags/규제개선/": {
       "views": 1
     },
     "/tags/글로벌전남아카데미/": {
@@ -1533,9 +1557,6 @@
     "/tags/직무설계/": {
       "views": 1
     },
-    "/tags/직무역량/": {
-      "views": 1
-    },
     "/tags/질관리/": {
       "views": 1
     },
@@ -1545,10 +1566,19 @@
     "/tags/첨단산업인재양성/": {
       "views": 1
     },
+    "/tags/첨단산업인재양성부트캠프/": {
+      "views": 1
+    },
     "/tags/청년도약/": {
       "views": 1
     },
     "/tags/청년인턴/": {
+      "views": 1
+    },
+    "/tags/컨텍스트관리/": {
+      "views": 1
+    },
+    "/tags/특성화/": {
       "views": 1
     },
     "/tags/특성화대학/": {
@@ -1558,7 +1588,7 @@
       "views": 1
     },
     "/tags/폐교활용/": {
-      "views": 1
+      "views": 2
     },
     "/tags/프로젝트기반학습/": {
       "views": 1
@@ -1590,6 +1620,9 @@
     "/tags/학업지속/": {
       "views": 1
     },
+    "/tags/한국승강기대/": {
+      "views": 1
+    },
     "/tags/한림대학교/": {
       "views": 1
     },
@@ -1606,7 +1639,7 @@
       "views": 1
     },
     "/theory/cohens-d/": {
-      "views": 2
+      "views": 1
     },
     "/theory/gsm8k/": {
       "views": 2
