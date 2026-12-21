@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T04:49:25.721568+00:00",
+    "generated_at": "2026-12-21T05:22:56.643925+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 157
+      "views": 161
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -36,6 +36,9 @@
     "/about/": {
       "views": 3
     },
+    "/ai/ai-agent-intern-or-dangerous-contractor/": {
+      "views": 1
+    },
     "/ai/ai-consulting-deployment/": {
       "views": 1
     },
@@ -46,7 +49,7 @@
       "views": 2
     },
     "/ai/ai-workstation-finetuning-mac-studio-dgx-spark-ryzen-ai-max/": {
-      "views": 21
+      "views": 23
     },
     "/ai/chatbot-to-judgment-api-jev/": {
       "views": 1
@@ -269,6 +272,9 @@
     },
     "/education/career-experience-university-curriculum/": {
       "views": 2
+    },
+    "/education/career-transition-inclusive-university/": {
+      "views": 1
     },
     "/education/central-asia-education-cooperation-operating-model/": {
       "views": 1
@@ -523,7 +529,7 @@
       "views": 2
     },
     "/education/koreatech-chungnam-vocational-pipeline-2026/": {
-      "views": 1
+      "views": 2
     },
     "/education/kumoh-anchor-superregional-2026/": {
       "views": 2
@@ -721,7 +727,7 @@
       "views": 1
     },
     "/education/university-flexibility-learning-evidence/": {
-      "views": 2
+      "views": 1
     },
     "/education/university-merger-operating-model/": {
       "views": 1
@@ -772,7 +778,7 @@
       "views": 1
     },
     "/education/교육과정-개편/": {
-      "views": 1
+      "views": 2
     },
     "/education/대학-통합/": {
       "views": 1
@@ -858,6 +864,9 @@
     "/gyeonggi-rise/": {
       "views": 1
     },
+    "/investing/2026-02-05/": {
+      "views": 1
+    },
     "/investing/2026-02-11-korea/": {
       "views": 1
     },
@@ -879,9 +888,6 @@
     "/investing/2026-06-22-us/": {
       "views": 1
     },
-    "/investing/2026-06-23-korea/": {
-      "views": 1
-    },
     "/investing/2026-06-26-us/": {
       "views": 1
     },
@@ -889,6 +895,9 @@
       "views": 1
     },
     "/investing/2026-07-17-us/": {
+      "views": 1
+    },
+    "/investing/2026-07-21-korea/": {
       "views": 1
     },
     "/investing/2026-09-30-korea/": {
@@ -910,9 +919,6 @@
       "views": 1
     },
     "/investing/2026-11-12-korea/": {
-      "views": 1
-    },
-    "/investing/2026-11-12-us/": {
       "views": 1
     },
     "/investing/2026-11-13-korea/": {
@@ -1012,7 +1018,7 @@
       "views": 2
     },
     "/macos/pip_install/": {
-      "views": 1
+      "views": 2
     },
     "/macos/tidal-dl/": {
       "views": 2
@@ -1088,6 +1094,9 @@
     },
     "/opt-out/": {
       "views": 2
+    },
+    "/risk-off/": {
+      "views": 1
     },
     "/running/2026-05-31-trail-running-training-log/": {
       "views": 1
@@ -1296,6 +1305,9 @@
     "/tags/oecd교육지표/": {
       "views": 1
     },
+    "/tags/pdf/": {
+      "views": 1
+    },
     "/tags/studykorea300k/": {
       "views": 2
     },
@@ -1339,7 +1351,7 @@
       "views": 1
     },
     "/tags/교원겸직/": {
-      "views": 1
+      "views": 2
     },
     "/tags/교원연수/": {
       "views": 1
@@ -1381,6 +1393,9 @@
       "views": 1
     },
     "/tags/국제공동연구/": {
+      "views": 1
+    },
+    "/tags/국제협력선도대학/": {
       "views": 1
     },
     "/tags/규제개선/": {
@@ -1428,7 +1443,13 @@
     "/tags/대학전략/": {
       "views": 1
     },
+    "/tags/대학정보공시/": {
+      "views": 1
+    },
     "/tags/대학특성화/": {
+      "views": 1
+    },
+    "/tags/대화기록/": {
       "views": 1
     },
     "/tags/도시과학/": {
@@ -1444,6 +1465,9 @@
       "views": 1
     },
     "/tags/마크다운쇼/": {
+      "views": 1
+    },
+    "/tags/메디푸드/": {
       "views": 1
     },
     "/tags/목원대학교/": {
@@ -1473,6 +1497,9 @@
     "/tags/블록펀딩/": {
       "views": 1
     },
+    "/tags/산학협력/": {
+      "views": 1
+    },
     "/tags/서울시립대학교/": {
       "views": 2
     },
@@ -1486,9 +1513,6 @@
       "views": 1
     },
     "/tags/수시/": {
-      "views": 1
-    },
-    "/tags/스캐폴딩/": {
       "views": 1
     },
     "/tags/시각디자인/": {
@@ -1593,9 +1617,6 @@
     "/tags/프로젝트기반학습/": {
       "views": 1
     },
-    "/tags/프롬프트/": {
-      "views": 1
-    },
     "/tags/학문후속세대/": {
       "views": 1
     },
@@ -1655,6 +1676,9 @@
     },
     "/welcome-to-market-analysis/": {
       "views": 4
+    },
+    "/worldcup-2026-scenarios/": {
+      "views": 1
     }
   }
 }
