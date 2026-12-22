@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T05:22:56.643925+00:00",
+    "generated_at": "2026-12-22T06:35:46.123111+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 161
+      "views": 163
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -49,7 +49,7 @@
       "views": 2
     },
     "/ai/ai-workstation-finetuning-mac-studio-dgx-spark-ryzen-ai-max/": {
-      "views": 23
+      "views": 24
     },
     "/ai/chatbot-to-judgment-api-jev/": {
       "views": 1
@@ -58,6 +58,12 @@
       "views": 1
     },
     "/ai/finetuning/": {
+      "views": 1
+    },
+    "/ai/generative-ai-privacy-guide-2026/": {
+      "views": 1
+    },
+    "/ai/heyling-day2/": {
       "views": 1
     },
     "/ai/hyundai-ax-proper-ai-use/": {
@@ -366,6 +372,9 @@
     "/education/first-career-project-budget/": {
       "views": 6
     },
+    "/education/first-career-project-operating-rules/": {
+      "views": 1
+    },
     "/education/flagship-national-university-operating-model/": {
       "views": 1
     },
@@ -382,7 +391,7 @@
       "views": 1
     },
     "/education/gks-student-support-operating-model/": {
-      "views": 2
+      "views": 3
     },
     "/education/glamp-research-hub-operating-model/": {
       "views": 1
@@ -511,7 +520,7 @@
       "views": 1
     },
     "/education/kmooc-financial-literacy-credit-design/": {
-      "views": 1
+      "views": 2
     },
     "/education/kongju-florida-hipergator-ai-infra/": {
       "views": 1
@@ -903,9 +912,6 @@
     "/investing/2026-09-30-korea/": {
       "views": 1
     },
-    "/investing/2026-10-12-korea/": {
-      "views": 1
-    },
     "/investing/2026-10-29-us/": {
       "views": 1
     },
@@ -1008,11 +1014,14 @@
     "/investing/2026-12-16-korea/": {
       "views": 1
     },
+    "/investing/2026-12-18-us/": {
+      "views": 1
+    },
     "/investing/hstech/": {
       "views": 1
     },
     "/macos/application10/": {
-      "views": 2
+      "views": 3
     },
     "/macos/mac-util/": {
       "views": 2
@@ -1123,7 +1132,7 @@
       "views": 1
     },
     "/tags/": {
-      "views": 3
+      "views": 4
     },
     "/tags/5극3특/": {
       "views": 1
@@ -1225,7 +1234,7 @@
       "views": 1
     },
     "/tags/ai평가/": {
-      "views": 2
+      "views": 3
     },
     "/tags/ai플러스x/": {
       "views": 1
@@ -1306,6 +1315,9 @@
       "views": 1
     },
     "/tags/pdf/": {
+      "views": 1
+    },
+    "/tags/running/": {
       "views": 1
     },
     "/tags/studykorea300k/": {
@@ -1536,6 +1548,9 @@
     "/tags/양성평등/": {
       "views": 1
     },
+    "/tags/에너지공대/": {
+      "views": 1
+    },
     "/tags/역량평가/": {
       "views": 1
     },
@@ -1642,6 +1657,9 @@
       "views": 1
     },
     "/tags/한국승강기대/": {
+      "views": 1
+    },
+    "/tags/한국어교육/": {
       "views": 1
     },
     "/tags/한림대학교/": {
