@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T06:35:46.123111+00:00",
+    "generated_at": "2026-12-23T05:51:10.013221+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 163
+      "views": 169
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -49,7 +49,7 @@
       "views": 2
     },
     "/ai/ai-workstation-finetuning-mac-studio-dgx-spark-ryzen-ai-max/": {
-      "views": 24
+      "views": 25
     },
     "/ai/chatbot-to-judgment-api-jev/": {
       "views": 1
@@ -208,7 +208,7 @@
       "views": 1
     },
     "/education/ai-teacher-training-transfer-design/": {
-      "views": 2
+      "views": 1
     },
     "/education/ai-university-cooperation-operating-rules/": {
       "views": 2
@@ -609,6 +609,9 @@
     "/education/practical-training/": {
       "views": 1
     },
+    "/education/prior-learning-credit-university-rules/": {
+      "views": 1
+    },
     "/education/private-university-restructuring-operating-model-2026/": {
       "views": 1
     },
@@ -888,10 +891,13 @@
     "/investing/2026-03-06-us/": {
       "views": 1
     },
-    "/investing/2026-04-30-us/": {
+    "/investing/2026-03-23-us/": {
       "views": 1
     },
-    "/investing/2026-06-12-us/": {
+    "/investing/2026-04-22-korea/": {
+      "views": 1
+    },
+    "/investing/2026-04-30-us/": {
       "views": 1
     },
     "/investing/2026-06-22-us/": {
@@ -1015,6 +1021,12 @@
       "views": 1
     },
     "/investing/2026-12-18-us/": {
+      "views": 1
+    },
+    "/investing/2026-12-21-korea/": {
+      "views": 1
+    },
+    "/investing/2026-12-21-us/": {
       "views": 1
     },
     "/investing/hstech/": {
@@ -1260,6 +1272,9 @@
     "/tags/b2b/": {
       "views": 1
     },
+    "/tags/claude/": {
+      "views": 1
+    },
     "/tags/csi300/": {
       "views": 2
     },
@@ -1291,7 +1306,7 @@
       "views": 1
     },
     "/tags/hstech/": {
-      "views": 4
+      "views": 5
     },
     "/tags/k-mooc/": {
       "views": 1
@@ -1500,6 +1515,9 @@
     "/tags/박사후연구원/": {
       "views": 2
     },
+    "/tags/방산/": {
+      "views": 1
+    },
     "/tags/베트남/": {
       "views": 1
     },
@@ -1614,6 +1632,9 @@
     "/tags/청년인턴/": {
       "views": 1
     },
+    "/tags/취업/": {
+      "views": 1
+    },
     "/tags/컨텍스트관리/": {
       "views": 1
     },
@@ -1663,6 +1684,9 @@
       "views": 1
     },
     "/tags/한림대학교/": {
+      "views": 1
+    },
+    "/tags/한의예과/": {
       "views": 1
     },
     "/tags/항공방산/": {
