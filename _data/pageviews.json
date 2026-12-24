@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T05:51:10.013221+00:00",
+    "generated_at": "2026-12-24T05:55:29.506378+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 169
+      "views": 172
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -27,11 +27,20 @@
     "/25b85524-4f59-46d8-ab51-2f223ada44af/": {
       "views": 2
     },
+    "/290da94f-8203-419e-b51c-dbf49cd11499/": {
+      "views": 2
+    },
     "/3f552952-3853-4382-9049-0a10b15fb92f/": {
       "views": 1
     },
     "/42f78c34-e0b7-43bd-bdbd-d28b85e23117/": {
       "views": 1
+    },
+    "/4fda40e3-c5b2-42f3-958b-99ed714ced1f/": {
+      "views": 2
+    },
+    "/8dbadefd-25b3-46b1-bfa1-b3126a0b9eeb/": {
+      "views": 2
     },
     "/about/": {
       "views": 3
@@ -312,6 +321,9 @@
     "/education/contract-department-regional-growth-engine/": {
       "views": 1
     },
+    "/education/critical-language-shared-curriculum/": {
+      "views": 1
+    },
     "/education/curriculum-portfolio/": {
       "views": 1
     },
@@ -358,7 +370,7 @@
       "views": 3
     },
     "/education/education-finance-future-fund/": {
-      "views": 3
+      "views": 2
     },
     "/education/education-innovation-regional-pathways/": {
       "views": 2
@@ -703,7 +715,7 @@
       "views": 1
     },
     "/education/student-housing-learning-access/": {
-      "views": 3
+      "views": 1
     },
     "/education/student-startup-revenue-governance/": {
       "views": 2
@@ -858,6 +870,9 @@
     "/fa39c797-9df9-48cd-93fb-e73c1c67d143/": {
       "views": 1
     },
+    "/fc2648bc-471a-4060-838f-fc23ec3c71cb/": {
+      "views": 2
+    },
     "/ffbcd63b-6568-4d04-833e-d5b06dfd6930/": {
       "views": 1
     },
@@ -904,9 +919,6 @@
       "views": 1
     },
     "/investing/2026-06-26-us/": {
-      "views": 1
-    },
-    "/investing/2026-06-30-us/": {
       "views": 1
     },
     "/investing/2026-07-17-us/": {
@@ -1015,7 +1027,7 @@
       "views": 1
     },
     "/investing/2026-12-15-us/": {
-      "views": 1
+      "views": 2
     },
     "/investing/2026-12-16-korea/": {
       "views": 1
@@ -1029,11 +1041,14 @@
     "/investing/2026-12-21-us/": {
       "views": 1
     },
+    "/investing/2026-12-22-us/": {
+      "views": 1
+    },
     "/investing/hstech/": {
       "views": 1
     },
     "/macos/application10/": {
-      "views": 3
+      "views": 2
     },
     "/macos/mac-util/": {
       "views": 2
@@ -1042,7 +1057,7 @@
       "views": 2
     },
     "/macos/tidal-dl/": {
-      "views": 2
+      "views": 1
     },
     "/notes/5극3특-공유대학/": {
       "views": 1
@@ -1308,6 +1323,9 @@
     "/tags/hstech/": {
       "views": 5
     },
+    "/tags/index/": {
+      "views": 1
+    },
     "/tags/k-mooc/": {
       "views": 1
     },
@@ -1339,7 +1357,10 @@
       "views": 2
     },
     "/tags/가야대/": {
-      "views": 2
+      "views": 1
+    },
+    "/tags/강원대학교/": {
+      "views": 1
     },
     "/tags/개념노트/": {
       "views": 1
@@ -1473,6 +1494,9 @@
     "/tags/대학정보공시/": {
       "views": 1
     },
+    "/tags/대학통폐합/": {
+      "views": 1
+    },
     "/tags/대학특성화/": {
       "views": 1
     },
@@ -1495,6 +1519,9 @@
       "views": 1
     },
     "/tags/메디푸드/": {
+      "views": 1
+    },
+    "/tags/모집요강/": {
       "views": 1
     },
     "/tags/목원대학교/": {
@@ -1543,6 +1570,9 @@
       "views": 1
     },
     "/tags/수시/": {
+      "views": 1
+    },
+    "/tags/순천향대/": {
       "views": 1
     },
     "/tags/시각디자인/": {
@@ -1612,6 +1642,9 @@
       "views": 1
     },
     "/tags/직무설계/": {
+      "views": 1
+    },
+    "/tags/진로지도/": {
       "views": 1
     },
     "/tags/질관리/": {
@@ -1702,6 +1735,9 @@
       "views": 1
     },
     "/theory/cohens-d/": {
+      "views": 1
+    },
+    "/theory/confidence/": {
       "views": 1
     },
     "/theory/gsm8k/": {
