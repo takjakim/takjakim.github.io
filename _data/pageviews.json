@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T05:55:29.506378+00:00",
+    "generated_at": "2026-12-25T05:49:25.121961+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 172
+      "views": 167
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -85,7 +85,7 @@
       "views": 1
     },
     "/ai/reflect-with-claude-ai-fluency/": {
-      "views": 1
+      "views": 2
     },
     "/ai/rocm/": {
       "views": 1
@@ -298,7 +298,7 @@
       "views": 2
     },
     "/education/changwon-university-issues-2026/": {
-      "views": 2
+      "views": 1
     },
     "/education/chungbuk-anchor-settlement-ecosystem/": {
       "views": 1
@@ -376,7 +376,7 @@
       "views": 2
     },
     "/education/education-oda-local-ownership/": {
-      "views": 2
+      "views": 1
     },
     "/education/execution-portfolio/": {
       "views": 1
@@ -735,6 +735,9 @@
     "/education/topik-ai-digital-operating-model/": {
       "views": 1
     },
+    "/education/tuition-cap-investment-accountability/": {
+      "views": 1
+    },
     "/education/tuition-committee-investment-accountability/": {
       "views": 1
     },
@@ -873,9 +876,6 @@
     "/fc2648bc-471a-4060-838f-fc23ec3c71cb/": {
       "views": 2
     },
-    "/ffbcd63b-6568-4d04-833e-d5b06dfd6930/": {
-      "views": 1
-    },
     "/g7-gx-industry-axis/": {
       "views": 3
     },
@@ -932,12 +932,6 @@
     },
     "/investing/2026-10-29-us/": {
       "views": 1
-    },
-    "/investing/2026-11-09-korea/": {
-      "views": 1
-    },
-    "/investing/2026-11-10-us/": {
-      "views": 2
     },
     "/investing/2026-11-11-korea/": {
       "views": 1
@@ -1290,6 +1284,9 @@
     "/tags/claude/": {
       "views": 1
     },
+    "/tags/conference/": {
+      "views": 1
+    },
     "/tags/csi300/": {
       "views": 2
     },
@@ -1321,7 +1318,7 @@
       "views": 1
     },
     "/tags/hstech/": {
-      "views": 5
+      "views": 4
     },
     "/tags/index/": {
       "views": 1
@@ -1350,14 +1347,20 @@
     "/tags/pdf/": {
       "views": 1
     },
+    "/tags/presentation/": {
+      "views": 1
+    },
     "/tags/running/": {
       "views": 1
     },
     "/tags/studykorea300k/": {
       "views": 2
     },
-    "/tags/가야대/": {
+    "/tags/training/": {
       "views": 1
+    },
+    "/tags/가야대/": {
+      "views": 2
     },
     "/tags/강원대학교/": {
       "views": 1
@@ -1405,7 +1408,7 @@
       "views": 1
     },
     "/tags/교육oda/": {
-      "views": 2
+      "views": 1
     },
     "/tags/교육검색/": {
       "views": 2
@@ -1431,6 +1434,9 @@
     "/tags/국가장학금/": {
       "views": 1
     },
+    "/tags/국립대통합/": {
+      "views": 1
+    },
     "/tags/국립대학/": {
       "views": 1
     },
@@ -1453,6 +1459,9 @@
       "views": 1
     },
     "/tags/금융교육/": {
+      "views": 1
+    },
+    "/tags/금융보안/": {
       "views": 1
     },
     "/tags/기숙사/": {
@@ -1488,6 +1497,9 @@
     "/tags/대학원/": {
       "views": 1
     },
+    "/tags/대학재정/": {
+      "views": 1
+    },
     "/tags/대학전략/": {
       "views": 1
     },
@@ -1501,6 +1513,9 @@
       "views": 1
     },
     "/tags/대화기록/": {
+      "views": 1
+    },
+    "/tags/도메인전문성/": {
       "views": 1
     },
     "/tags/도시과학/": {
