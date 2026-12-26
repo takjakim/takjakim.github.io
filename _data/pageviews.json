@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T05:49:25.121961+00:00",
+    "generated_at": "2026-12-26T05:42:13.030404+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 167
+      "views": 163
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -43,7 +43,7 @@
       "views": 2
     },
     "/about/": {
-      "views": 3
+      "views": 2
     },
     "/ai/ai-agent-intern-or-dangerous-contractor/": {
       "views": 1
@@ -55,7 +55,7 @@
       "views": 1
     },
     "/ai/ai-productivity-conference-synthesis/": {
-      "views": 2
+      "views": 1
     },
     "/ai/ai-workstation-finetuning-mac-studio-dgx-spark-ryzen-ai-max/": {
       "views": 25
@@ -175,7 +175,7 @@
       "views": 4
     },
     "/education/academic-outcomes-ownership-governance/": {
-      "views": 3
+      "views": 1
     },
     "/education/admissions-platform-governance-2026/": {
       "views": 1
@@ -247,7 +247,7 @@
       "views": 1
     },
     "/education/anchor-shared-university-operating-model/": {
-      "views": 2
+      "views": 1
     },
     "/education/anchor-superregional-talent-2026/": {
       "views": 1
@@ -699,6 +699,9 @@
     "/education/settlement-oriented-talent-development/": {
       "views": 1
     },
+    "/education/share-research-infrastructure-governance/": {
+      "views": 2
+    },
     "/education/socratic-questioning/": {
       "views": 2
     },
@@ -906,7 +909,13 @@
     "/investing/2026-03-06-us/": {
       "views": 1
     },
+    "/investing/2026-03-17-us/": {
+      "views": 1
+    },
     "/investing/2026-03-23-us/": {
+      "views": 1
+    },
+    "/investing/2026-04-15-us/": {
       "views": 1
     },
     "/investing/2026-04-22-korea/": {
@@ -1048,7 +1057,7 @@
       "views": 2
     },
     "/macos/pip_install/": {
-      "views": 2
+      "views": 1
     },
     "/macos/tidal-dl/": {
       "views": 1
@@ -1249,7 +1258,7 @@
       "views": 1
     },
     "/tags/ai코딩/": {
-      "views": 1
+      "views": 2
     },
     "/tags/ai튜터/": {
       "views": 1
@@ -1267,7 +1276,7 @@
       "views": 1
     },
     "/tags/ax/": {
-      "views": 1
+      "views": 2
     },
     "/tags/ax교육/": {
       "views": 1
@@ -1351,6 +1360,9 @@
       "views": 1
     },
     "/tags/running/": {
+      "views": 2
+    },
+    "/tags/ryzenaimax/": {
       "views": 1
     },
     "/tags/studykorea300k/": {
@@ -1423,6 +1435,9 @@
       "views": 1
     },
     "/tags/교육여건/": {
+      "views": 1
+    },
+    "/tags/교육재정/": {
       "views": 1
     },
     "/tags/교육투자/": {
@@ -1584,9 +1599,6 @@
     "/tags/수산업/": {
       "views": 1
     },
-    "/tags/수시/": {
-      "views": 1
-    },
     "/tags/순천향대/": {
       "views": 1
     },
@@ -1644,7 +1656,13 @@
     "/tags/일론머스크/": {
       "views": 1
     },
+    "/tags/전문대입시/": {
+      "views": 1
+    },
     "/tags/정보보호/": {
+      "views": 1
+    },
+    "/tags/제조업/": {
       "views": 1
     },
     "/tags/지방국립대/": {
