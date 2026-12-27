@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T05:42:13.030404+00:00",
+    "generated_at": "2026-12-27T05:32:09.180246+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 163
+      "views": 157
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -56,6 +56,9 @@
     },
     "/ai/ai-productivity-conference-synthesis/": {
       "views": 1
+    },
+    "/ai/ai-research-university-performance/": {
+      "views": 2
     },
     "/ai/ai-workstation-finetuning-mac-studio-dgx-spark-ryzen-ai-max/": {
       "views": 25
@@ -172,7 +175,7 @@
       "views": 1
     },
     "/education/2026-university-innovation-support-plan/": {
-      "views": 4
+      "views": 3
     },
     "/education/academic-outcomes-ownership-governance/": {
       "views": 1
@@ -196,7 +199,7 @@
       "views": 1
     },
     "/education/ai-bootcamp-team-individual-evidence/": {
-      "views": 3
+      "views": 1
     },
     "/education/ai-centered-university-ax-operating-model/": {
       "views": 1
@@ -209,6 +212,9 @@
     },
     "/education/ai-dx-vocational-college-checklist/": {
       "views": 1
+    },
+    "/education/ai-education-learning-evidence/": {
+      "views": 2
     },
     "/education/ai-education/": {
       "views": 1
@@ -334,7 +340,7 @@
       "views": 2
     },
     "/education/daegu-health-glocal-care/": {
-      "views": 5
+      "views": 4
     },
     "/education/daelim-anchor-recruit-operating-model/": {
       "views": 1
@@ -382,7 +388,7 @@
       "views": 1
     },
     "/education/first-career-project-budget/": {
-      "views": 6
+      "views": 5
     },
     "/education/first-career-project-operating-rules/": {
       "views": 1
@@ -607,7 +613,7 @@
       "views": 1
     },
     "/education/physical-ai-shared-training-infrastructure/": {
-      "views": 1
+      "views": 2
     },
     "/education/pknu-ax-innovation-college-strategy/": {
       "views": 2
@@ -763,7 +769,7 @@
       "views": 1
     },
     "/education/university-region-committee-execution-2026/": {
-      "views": 3
+      "views": 2
     },
     "/education/university-regulation-autonomy-anchor/": {
       "views": 1
@@ -906,13 +912,13 @@
     "/investing/2026-02-23-us/": {
       "views": 1
     },
-    "/investing/2026-03-06-us/": {
-      "views": 1
-    },
     "/investing/2026-03-17-us/": {
       "views": 1
     },
     "/investing/2026-03-23-us/": {
+      "views": 1
+    },
+    "/investing/2026-03-31-us/": {
       "views": 1
     },
     "/investing/2026-04-15-us/": {
@@ -922,6 +928,9 @@
       "views": 1
     },
     "/investing/2026-04-30-us/": {
+      "views": 1
+    },
+    "/investing/2026-05-06-us/": {
       "views": 1
     },
     "/investing/2026-06-22-us/": {
@@ -997,7 +1006,7 @@
       "views": 1
     },
     "/investing/2026-11-25-us/": {
-      "views": 2
+      "views": 1
     },
     "/investing/2026-11-26-korea/": {
       "views": 2
@@ -1357,6 +1366,9 @@
       "views": 1
     },
     "/tags/presentation/": {
+      "views": 1
+    },
+    "/tags/responsibleai/": {
       "views": 1
     },
     "/tags/running/": {
@@ -1779,7 +1791,7 @@
     "/theory/kobest/": {
       "views": 3
     },
-    "/theory/zpd/": {
+    "/theory/type-token-ratio-ttr/": {
       "views": 1
     },
     "/welcome-to-ai/": {
