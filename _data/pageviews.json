@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T05:32:09.180246+00:00",
+    "generated_at": "2026-12-28T06:06:26.469804+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 157
+      "views": 160
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -17,9 +17,6 @@
     },
     "/1ee98b66-4487-4837-929b-c6e2f20e2ecf/": {
       "views": 2
-    },
-    "/1f8bfe38-d924-4bd5-abc6-6cb2eee320f6/": {
-      "views": 1
     },
     "/24ed963a-83d3-4c33-9cfe-a65bac35a8e0/": {
       "views": 1
@@ -97,9 +94,6 @@
       "views": 1
     },
     "/ai/vibe-coding-to-spec-coding/": {
-      "views": 1
-    },
-    "/ai/why-ai-managed-wiki-rots/": {
       "views": 1
     },
     "/b9070d5b-0cbe-4220-90f4-37f0b6587012/": {
@@ -195,9 +189,6 @@
     "/education/ai-basic-curriculum-major-redesign/": {
       "views": 1
     },
-    "/education/ai-bootcamp-matchingday-operating-model/": {
-      "views": 1
-    },
     "/education/ai-bootcamp-team-individual-evidence/": {
       "views": 1
     },
@@ -235,9 +226,6 @@
       "views": 1
     },
     "/education/anchor-forest-regional-talent-strategy/": {
-      "views": 1
-    },
-    "/education/anchor-growth-engine-budget/": {
       "views": 1
     },
     "/education/anchor-growth-engine-talent/": {
@@ -322,9 +310,6 @@
       "views": 2
     },
     "/education/cnu-kongju-integration-governance/": {
-      "views": 1
-    },
-    "/education/contract-department-regional-growth-engine/": {
       "views": 1
     },
     "/education/critical-language-shared-curriculum/": {
@@ -489,9 +474,6 @@
     "/education/jeonnam-medical-school-plan-governance/": {
       "views": 3
     },
-    "/education/job-competency/": {
-      "views": 1
-    },
     "/education/joint-curriculum/": {
       "views": 2
     },
@@ -502,7 +484,7 @@
       "views": 2
     },
     "/education/junior-college-presidents-survival-strategy/": {
-      "views": 1
+      "views": 2
     },
     "/education/junior-college-super-specialization-operating-model-2026/": {
       "views": 1
@@ -561,9 +543,6 @@
     "/education/kumoh-anchor-superregional-2026/": {
       "views": 2
     },
-    "/education/kyungwoon-anchor-air-mobility/": {
-      "views": 1
-    },
     "/education/lifelong-learning-neighborhood-network/": {
       "views": 1
     },
@@ -598,6 +577,9 @@
       "views": 3
     },
     "/education/oecd-education-indicators-university-strategy-2026/": {
+      "views": 1
+    },
+    "/education/open-korean-learning-university-support/": {
       "views": 1
     },
     "/education/open-major/": {
@@ -691,10 +673,10 @@
       "views": 1
     },
     "/education/scholarship-to-learning-continuity/": {
-      "views": 2
+      "views": 1
     },
     "/education/scnu-anchor-bburi-talent-pipeline-2026/": {
-      "views": 2
+      "views": 1
     },
     "/education/scnu-global-academy-pathway-2026/": {
       "views": 1
@@ -727,7 +709,7 @@
       "views": 1
     },
     "/education/student-startup-revenue-governance/": {
-      "views": 2
+      "views": 1
     },
     "/education/students-use-ai-scores-fall/": {
       "views": 1
@@ -912,6 +894,12 @@
     "/investing/2026-02-23-us/": {
       "views": 1
     },
+    "/investing/2026-03-02-us/": {
+      "views": 1
+    },
+    "/investing/2026-03-05-us/": {
+      "views": 1
+    },
     "/investing/2026-03-17-us/": {
       "views": 1
     },
@@ -943,9 +931,6 @@
       "views": 1
     },
     "/investing/2026-07-21-korea/": {
-      "views": 1
-    },
-    "/investing/2026-09-30-korea/": {
       "views": 1
     },
     "/investing/2026-10-29-us/": {
@@ -1069,7 +1054,7 @@
       "views": 1
     },
     "/macos/tidal-dl/": {
-      "views": 1
+      "views": 2
     },
     "/notes/5극3특-공유대학/": {
       "views": 1
@@ -1222,7 +1207,7 @@
       "views": 1
     },
     "/tags/ai부트캠프/": {
-      "views": 1
+      "views": 2
     },
     "/tags/ai시스템/": {
       "views": 1
@@ -1270,7 +1255,7 @@
       "views": 2
     },
     "/tags/ai튜터/": {
-      "views": 1
+      "views": 2
     },
     "/tags/ai평가/": {
       "views": 3
@@ -1285,7 +1270,7 @@
       "views": 1
     },
     "/tags/ax/": {
-      "views": 2
+      "views": 1
     },
     "/tags/ax교육/": {
       "views": 1
@@ -1413,6 +1398,9 @@
     "/tags/고등교육통계/": {
       "views": 1
     },
+    "/tags/공동교육/": {
+      "views": 1
+    },
     "/tags/공동교육과정/": {
       "views": 2
     },
@@ -1489,6 +1477,9 @@
       "views": 1
     },
     "/tags/금융보안/": {
+      "views": 1
+    },
+    "/tags/기기주권/": {
       "views": 1
     },
     "/tags/기숙사/": {
@@ -1599,6 +1590,9 @@
     "/tags/산학협력/": {
       "views": 1
     },
+    "/tags/서울대10개만들기/": {
+      "views": 1
+    },
     "/tags/서울시립대학교/": {
       "views": 2
     },
@@ -1615,6 +1609,9 @@
       "views": 1
     },
     "/tags/시각디자인/": {
+      "views": 1
+    },
+    "/tags/실행지표/": {
       "views": 1
     },
     "/tags/싱가포르/": {
@@ -1650,6 +1647,9 @@
     "/tags/영재교육/": {
       "views": 1
     },
+    "/tags/원격교육/": {
+      "views": 1
+    },
     "/tags/이주배경학생/": {
       "views": 1
     },
@@ -1666,6 +1666,9 @@
       "views": 1
     },
     "/tags/일론머스크/": {
+      "views": 1
+    },
+    "/tags/저작권/": {
       "views": 1
     },
     "/tags/전문대입시/": {
@@ -1693,6 +1696,9 @@
       "views": 1
     },
     "/tags/질관리/": {
+      "views": 1
+    },
+    "/tags/질문설계/": {
       "views": 1
     },
     "/tags/첨단산업-특성화대학/": {
@@ -1771,6 +1777,9 @@
       "views": 1
     },
     "/tags/항공산업/": {
+      "views": 1
+    },
+    "/tags/항공정비학과/": {
       "views": 1
     },
     "/tags/현대자동차/": {
