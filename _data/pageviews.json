@@ -1,37 +1,25 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T06:06:26.469804+00:00",
+    "generated_at": "2026-12-29T06:57:37.480544+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 160
+      "views": 162
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
     },
-    "/09d90ebf-3095-473e-9e69-eb51cade9aca/": {
-      "views": 1
-    },
     "/1ee98b66-4487-4837-929b-c6e2f20e2ecf/": {
       "views": 2
-    },
-    "/24ed963a-83d3-4c33-9cfe-a65bac35a8e0/": {
-      "views": 1
     },
     "/25b85524-4f59-46d8-ab51-2f223ada44af/": {
       "views": 2
     },
     "/290da94f-8203-419e-b51c-dbf49cd11499/": {
       "views": 2
-    },
-    "/3f552952-3853-4382-9049-0a10b15fb92f/": {
-      "views": 1
-    },
-    "/42f78c34-e0b7-43bd-bdbd-d28b85e23117/": {
-      "views": 1
     },
     "/4fda40e3-c5b2-42f3-958b-99ed714ced1f/": {
       "views": 2
@@ -99,12 +87,6 @@
     "/b9070d5b-0cbe-4220-90f4-37f0b6587012/": {
       "views": 2
     },
-    "/cc2ca897-9083-4fd2-b628-52cef95d50a3/": {
-      "views": 1
-    },
-    "/ce2a68f2-01e4-4d49-af5b-502e20791c3a/": {
-      "views": 2
-    },
     "/college-consulting/": {
       "views": 1
     },
@@ -120,11 +102,8 @@
     "/daily/": {
       "views": 1
     },
-    "/dev/macos/Safari-to-Chrome/": {
-      "views": 1
-    },
     "/dev/macos/sidecarpatcher/": {
-      "views": 2
+      "views": 1
     },
     "/dev/markdown-hangul/part-1/": {
       "views": 1
@@ -325,7 +304,7 @@
       "views": 2
     },
     "/education/daegu-health-glocal-care/": {
-      "views": 4
+      "views": 2
     },
     "/education/daelim-anchor-recruit-operating-model/": {
       "views": 1
@@ -373,7 +352,7 @@
       "views": 1
     },
     "/education/first-career-project-budget/": {
-      "views": 5
+      "views": 4
     },
     "/education/first-career-project-operating-rules/": {
       "views": 1
@@ -409,7 +388,7 @@
       "views": 1
     },
     "/education/glocal30-junior-college-track-2026/": {
-      "views": 2
+      "views": 1
     },
     "/education/gou-consortium-shared-university/": {
       "views": 2
@@ -442,7 +421,7 @@
       "views": 2
     },
     "/education/hanbat-biz-minds-daejeon-startup-pathway/": {
-      "views": 1
+      "views": 3
     },
     "/education/high-school-university-learning-continuity/": {
       "views": 3
@@ -461,6 +440,9 @@
     },
     "/education/inje-uhs-hospital-roadmap/": {
       "views": 1
+    },
+    "/education/international-exchange-performance-ledger/": {
+      "views": 2
     },
     "/education/international-students-settlement-operating-model/": {
       "views": 1
@@ -520,7 +502,7 @@
       "views": 1
     },
     "/education/kmooc-financial-literacy-credit-design/": {
-      "views": 2
+      "views": 1
     },
     "/education/kongju-florida-hipergator-ai-infra/": {
       "views": 1
@@ -574,7 +556,7 @@
       "views": 4
     },
     "/education/national-university-gender-equity-governance/": {
-      "views": 3
+      "views": 2
     },
     "/education/oecd-education-indicators-university-strategy-2026/": {
       "views": 1
@@ -684,9 +666,6 @@
     "/education/sehan-university-rise-aviation-welfare-2026/": {
       "views": 1
     },
-    "/education/settlement-oriented-talent-development/": {
-      "views": 1
-    },
     "/education/share-research-infrastructure-governance/": {
       "views": 2
     },
@@ -700,9 +679,6 @@
       "views": 1
     },
     "/education/strategic-field/": {
-      "views": 1
-    },
-    "/education/student-data-portability-career-strategy/": {
       "views": 1
     },
     "/education/student-housing-learning-access/": {
@@ -775,9 +751,6 @@
       "views": 1
     },
     "/education/vocational-college-strategy-ai-anchor/": {
-      "views": 1
-    },
-    "/education/vocational-education-act/": {
       "views": 1
     },
     "/education/vocational-graduate-pathway/": {
@@ -859,9 +832,6 @@
       "views": 1
     },
     "/f1d1397a-3147-44cc-9119-7a954b29aa2e/": {
-      "views": 2
-    },
-    "/fa39c797-9df9-48cd-93fb-e73c1c67d143/": {
       "views": 1
     },
     "/fc2648bc-471a-4060-838f-fc23ec3c71cb/": {
@@ -874,7 +844,7 @@
       "views": 1
     },
     "/graph/": {
-      "views": 1
+      "views": 2
     },
     "/gyeonggi-five-regions/": {
       "views": 1
@@ -903,6 +873,9 @@
     "/investing/2026-03-17-us/": {
       "views": 1
     },
+    "/investing/2026-03-18-us/": {
+      "views": 1
+    },
     "/investing/2026-03-23-us/": {
       "views": 1
     },
@@ -918,10 +891,16 @@
     "/investing/2026-04-30-us/": {
       "views": 1
     },
+    "/investing/2026-05-04-korea/": {
+      "views": 1
+    },
     "/investing/2026-05-06-us/": {
       "views": 1
     },
     "/investing/2026-06-22-us/": {
+      "views": 1
+    },
+    "/investing/2026-06-25-us/": {
       "views": 1
     },
     "/investing/2026-06-26-us/": {
@@ -1045,9 +1024,6 @@
       "views": 1
     },
     "/macos/application10/": {
-      "views": 2
-    },
-    "/macos/mac-util/": {
       "views": 2
     },
     "/macos/pip_install/": {
@@ -1296,6 +1272,9 @@
     "/tags/cursor/": {
       "views": 2
     },
+    "/tags/cxmt/": {
+      "views": 1
+    },
     "/tags/dev/": {
       "views": 2
     },
@@ -1317,7 +1296,13 @@
     "/tags/gou컨소시엄/": {
       "views": 1
     },
+    "/tags/governance/": {
+      "views": 1
+    },
     "/tags/gpt6astra/": {
+      "views": 1
+    },
+    "/tags/heyling/": {
       "views": 1
     },
     "/tags/hstech/": {
@@ -1345,6 +1330,9 @@
       "views": 1
     },
     "/tags/oecd교육지표/": {
+      "views": 1
+    },
+    "/tags/official-doc/": {
       "views": 1
     },
     "/tags/pdf/": {
@@ -1407,7 +1395,13 @@
     "/tags/공동활용/": {
       "views": 1
     },
+    "/tags/공정성/": {
+      "views": 1
+    },
     "/tags/광주앵커/": {
+      "views": 1
+    },
+    "/tags/교수학습/": {
       "views": 1
     },
     "/tags/교수학습지원/": {
@@ -1647,7 +1641,13 @@
     "/tags/영재교육/": {
       "views": 1
     },
+    "/tags/울산/": {
+      "views": 1
+    },
     "/tags/원격교육/": {
+      "views": 1
+    },
+    "/tags/융합교육/": {
       "views": 1
     },
     "/tags/이주배경학생/": {
@@ -1668,6 +1668,9 @@
     "/tags/일론머스크/": {
       "views": 1
     },
+    "/tags/자동화/": {
+      "views": 1
+    },
     "/tags/저작권/": {
       "views": 1
     },
@@ -1680,7 +1683,13 @@
     "/tags/제조업/": {
       "views": 1
     },
+    "/tags/중앙아시아/": {
+      "views": 1
+    },
     "/tags/지방국립대/": {
+      "views": 1
+    },
+    "/tags/지역연구거점/": {
       "views": 1
     },
     "/tags/지역인재/": {
