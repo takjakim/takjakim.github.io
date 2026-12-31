@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T06:04:40.969653+00:00",
+    "generated_at": "2026-12-31T06:04:20.824127+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 166
+      "views": 170
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -44,6 +44,9 @@
     },
     "/ai/ai-research-university-performance/": {
       "views": 2
+    },
+    "/ai/ai-wealth-musk-anthropic-public-benefit/": {
+      "views": 1
     },
     "/ai/ai-workstation-finetuning-mac-studio-dgx-spark-ryzen-ai-max/": {
       "views": 25
@@ -319,7 +322,7 @@
       "views": 1
     },
     "/education/digital-sprout-performance-data-governance/": {
-      "views": 2
+      "views": 1
     },
     "/education/digital-transformation/": {
       "views": 1
@@ -355,7 +358,7 @@
       "views": 1
     },
     "/education/first-career-project-budget/": {
-      "views": 4
+      "views": 5
     },
     "/education/first-career-project-operating-rules/": {
       "views": 1
@@ -436,6 +439,9 @@
       "views": 1
     },
     "/education/humanities-ai-curriculum-2026/": {
+      "views": 1
+    },
+    "/education/humanities-regional-research-governance/": {
       "views": 1
     },
     "/education/industry-university-expo-operating-model/": {
@@ -816,25 +822,10 @@
     "/education/지역특화형-비자/": {
       "views": 1
     },
-    "/education/지역혁신/": {
-      "views": 1
-    },
-    "/education/직무-한국어/": {
-      "views": 1
-    },
-    "/education/캠퍼스-특성화/": {
-      "views": 1
-    },
-    "/education/특성화-인센티브/": {
-      "views": 1
-    },
     "/education/학생성공/": {
       "views": 1
     },
     "/education/해외인재/": {
-      "views": 1
-    },
-    "/education/현장실습/": {
       "views": 1
     },
     "/fc2648bc-471a-4060-838f-fc23ec3c71cb/": {
@@ -861,9 +852,6 @@
     "/investing/2026-02-11-korea/": {
       "views": 1
     },
-    "/investing/2026-02-13-korea/": {
-      "views": 1
-    },
     "/investing/2026-02-23-us/": {
       "views": 1
     },
@@ -885,6 +873,9 @@
     "/investing/2026-03-23-us/": {
       "views": 1
     },
+    "/investing/2026-03-30-us/": {
+      "views": 1
+    },
     "/investing/2026-03-31-us/": {
       "views": 1
     },
@@ -901,6 +892,9 @@
       "views": 1
     },
     "/investing/2026-05-06-us/": {
+      "views": 1
+    },
+    "/investing/2026-05-08-us/": {
       "views": 1
     },
     "/investing/2026-06-22-us/": {
@@ -988,7 +982,7 @@
       "views": 1
     },
     "/investing/2026-11-30-korea/": {
-      "views": 2
+      "views": 3
     },
     "/investing/2026-11-30-us/": {
       "views": 1
@@ -1026,11 +1020,17 @@
     "/investing/2026-12-22-us/": {
       "views": 1
     },
+    "/investing/2026-12-23-us/": {
+      "views": 1
+    },
+    "/investing/csi300/": {
+      "views": 1
+    },
     "/investing/hstech/": {
       "views": 1
     },
     "/macos/application10/": {
-      "views": 2
+      "views": 1
     },
     "/macos/pip_install/": {
       "views": 1
@@ -1108,7 +1108,7 @@
       "views": 1
     },
     "/opt-out/": {
-      "views": 2
+      "views": 1
     },
     "/risk-off/": {
       "views": 1
@@ -1161,19 +1161,10 @@
     "/tags/ai/": {
       "views": 2
     },
-    "/tags/aid전환/": {
-      "views": 1
-    },
     "/tags/ai거버넌스/": {
       "views": 1
     },
     "/tags/ai교육/": {
-      "views": 1
-    },
-    "/tags/ai글쓰기/": {
-      "views": 1
-    },
-    "/tags/ai네이티브조직/": {
       "views": 1
     },
     "/tags/ai디자인센터/": {
@@ -1191,9 +1182,6 @@
     "/tags/ai부트캠프/": {
       "views": 2
     },
-    "/tags/ai시스템/": {
-      "views": 1
-    },
     "/tags/ai안전/": {
       "views": 1
     },
@@ -1210,12 +1198,6 @@
       "views": 1
     },
     "/tags/ai융합/": {
-      "views": 1
-    },
-    "/tags/ai융합인재/": {
-      "views": 1
-    },
-    "/tags/ai의료융합/": {
       "views": 1
     },
     "/tags/ai인재양성/": {
@@ -1240,7 +1222,7 @@
       "views": 2
     },
     "/tags/ai평가/": {
-      "views": 3
+      "views": 2
     },
     "/tags/ai플러스x/": {
       "views": 1
@@ -1287,9 +1269,6 @@
     "/tags/digitalgarden/": {
       "views": 1
     },
-    "/tags/d등급/": {
-      "views": 1
-    },
     "/tags/g7/": {
       "views": 1
     },
@@ -1297,9 +1276,6 @@
       "views": 1
     },
     "/tags/gmp/": {
-      "views": 1
-    },
-    "/tags/gou컨소시엄/": {
       "views": 1
     },
     "/tags/governance/": {
@@ -1332,10 +1308,10 @@
     "/tags/linc3-0/": {
       "views": 1
     },
-    "/tags/market/": {
+    "/tags/llmwiki/": {
       "views": 1
     },
-    "/tags/oecd교육지표/": {
+    "/tags/market/": {
       "views": 1
     },
     "/tags/official-doc/": {
@@ -1357,7 +1333,7 @@
       "views": 1
     },
     "/tags/studykorea300k/": {
-      "views": 2
+      "views": 1
     },
     "/tags/training/": {
       "views": 1
@@ -1387,7 +1363,7 @@
       "views": 1
     },
     "/tags/고등교육법/": {
-      "views": 1
+      "views": 2
     },
     "/tags/고등교육통계/": {
       "views": 1
@@ -1560,6 +1536,9 @@
     "/tags/메디푸드/": {
       "views": 1
     },
+    "/tags/모델학습/": {
+      "views": 1
+    },
     "/tags/모집요강/": {
       "views": 1
     },
@@ -1593,6 +1572,9 @@
     "/tags/블록펀딩/": {
       "views": 1
     },
+    "/tags/사무직/": {
+      "views": 1
+    },
     "/tags/산학협력/": {
       "views": 1
     },
@@ -1624,6 +1606,9 @@
       "views": 1
     },
     "/tags/싱가포르/": {
+      "views": 1
+    },
+    "/tags/아이패드/": {
       "views": 1
     },
     "/tags/아주대/": {
@@ -1660,6 +1645,9 @@
       "views": 1
     },
     "/tags/원격교육/": {
+      "views": 1
+    },
+    "/tags/원대협/": {
       "views": 1
     },
     "/tags/융합교육/": {
@@ -1764,6 +1752,9 @@
     "/tags/프로젝트기반학습/": {
       "views": 1
     },
+    "/tags/필즈상/": {
+      "views": 1
+    },
     "/tags/학문후속세대/": {
       "views": 1
     },
@@ -1809,6 +1800,9 @@
     "/tags/항공정비학과/": {
       "views": 1
     },
+    "/tags/해상풍력/": {
+      "views": 1
+    },
     "/tags/현대자동차/": {
       "views": 1
     },
@@ -1825,7 +1819,7 @@
       "views": 2
     },
     "/theory/kobest/": {
-      "views": 3
+      "views": 2
     },
     "/theory/type-token-ratio-ttr/": {
       "views": 1
@@ -1834,7 +1828,7 @@
       "views": 1
     },
     "/welcome-to-market-analysis/": {
-      "views": 4
+      "views": 1
     },
     "/worldcup-2026-scenarios/": {
       "views": 1
