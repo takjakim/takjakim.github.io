@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T06:38:48.444202+00:00",
+    "generated_at": "2027-01-02T05:55:54.548869+00:00",
     "note": "GA4 Data API can lag hours; empty result right after install may be normal.",
     "property_id": "391730814",
     "range": "last_30_days_including_today"
   },
   "paths": {
     "/": {
-      "views": 175
+      "views": 171
     },
     "/01423036-11a1-43d3-8754-1c39b6066bca/": {
       "views": 2
@@ -31,9 +31,6 @@
       "views": 2
     },
     "/ai/ai-agent-intern-or-dangerous-contractor/": {
-      "views": 1
-    },
-    "/ai/ai-consulting-deployment/": {
       "views": 1
     },
     "/ai/ai-productivity-conference-synthesis/": {
@@ -64,9 +61,6 @@
       "views": 1
     },
     "/ai/hyundai-ax-proper-ai-use/": {
-      "views": 1
-    },
-    "/ai/mlx/": {
       "views": 1
     },
     "/ai/reflect-with-claude-ai-fluency/": {
@@ -105,23 +99,8 @@
     "/dev/macos/sidecarpatcher/": {
       "views": 2
     },
-    "/dev/markdown-hangul/part-1/": {
-      "views": 1
-    },
-    "/dev/markdown-hangul/part-2/": {
-      "views": 1
-    },
-    "/dev/markdown-hangul/part-3/": {
-      "views": 1
-    },
-    "/dev/marp-editor/devlog-1/": {
-      "views": 1
-    },
-    "/dev/stats-method/planning/": {
-      "views": 1
-    },
     "/digital-garden-concept/": {
-      "views": 3
+      "views": 2
     },
     "/e9cdcd5c-4303-4252-ade5-9fefe5d5fa2e/": {
       "views": 1
@@ -133,7 +112,7 @@
       "views": 1
     },
     "/education/2026-university-innovation-support-plan/": {
-      "views": 4
+      "views": 3
     },
     "/education/academic-outcomes-ownership-governance/": {
       "views": 1
@@ -211,7 +190,7 @@
       "views": 1
     },
     "/education/apec-ai-policy-transfer-university/": {
-      "views": 3
+      "views": 1
     },
     "/education/arwu-award-research-governance/": {
       "views": 3
@@ -286,7 +265,7 @@
       "views": 1
     },
     "/education/cybersecurity-ai-assessment-governance/": {
-      "views": 2
+      "views": 1
     },
     "/education/daegu-health-glocal-care/": {
       "views": 2
@@ -337,10 +316,10 @@
       "views": 1
     },
     "/education/first-career-project-budget/": {
-      "views": 5
+      "views": 6
     },
     "/education/first-career-project-operating-rules/": {
-      "views": 1
+      "views": 2
     },
     "/education/flagship-national-university-operating-model/": {
       "views": 1
@@ -358,7 +337,7 @@
       "views": 1
     },
     "/education/gks-student-support-operating-model/": {
-      "views": 3
+      "views": 4
     },
     "/education/glamp-research-hub-operating-model/": {
       "views": 1
@@ -376,7 +355,7 @@
       "views": 1
     },
     "/education/gou-consortium-shared-university/": {
-      "views": 2
+      "views": 1
     },
     "/education/graduate-employment-outcome-dashboard/": {
       "views": 1
@@ -412,6 +391,9 @@
       "views": 3
     },
     "/education/high-school-university-learning-continuity/": {
+      "views": 1
+    },
+    "/education/higher-education-finance-crosswalk-2027/": {
       "views": 1
     },
     "/education/higher-vocational-education/": {
@@ -619,7 +601,7 @@
       "views": 1
     },
     "/education/research-excellence-reuse-infrastructure/": {
-      "views": 1
+      "views": 2
     },
     "/education/rise-governance-operating-model-2026/": {
       "views": 1
@@ -658,10 +640,10 @@
       "views": 1
     },
     "/education/share-research-infrastructure-governance/": {
-      "views": 3
+      "views": 4
     },
     "/education/socratic-questioning/": {
-      "views": 2
+      "views": 1
     },
     "/education/soonchunhyang-glamp-research-hub-2026/": {
       "views": 1
@@ -676,7 +658,7 @@
       "views": 1
     },
     "/education/student-startup-revenue-governance/": {
-      "views": 1
+      "views": 2
     },
     "/education/students-use-ai-scores-fall/": {
       "views": 1
@@ -694,7 +676,7 @@
       "views": 1
     },
     "/education/tuition-cap-investment-accountability/": {
-      "views": 2
+      "views": 3
     },
     "/education/tuition-committee-investment-accountability/": {
       "views": 1
@@ -748,7 +730,7 @@
       "views": 1
     },
     "/education/youth-internship-university-job-design/": {
-      "views": 2
+      "views": 1
     },
     "/education/youth-policy-forum-feedback-loop/": {
       "views": 1
@@ -756,13 +738,28 @@
     "/education/youth-regional-talent-support-handoffs/": {
       "views": 1
     },
-    "/education/zpd/": {
+    "/education/교육과정-개편/": {
       "views": 2
     },
-    "/education/교육과정-개편/": {
+    "/education/대학-통합/": {
+      "views": 2
+    },
+    "/education/대학알리미/": {
+      "views": 1
+    },
+    "/education/데이터-기반-대학경영/": {
       "views": 1
     },
     "/education/디지털-트윈-실습/": {
+      "views": 1
+    },
+    "/education/사업-포트폴리오/": {
+      "views": 1
+    },
+    "/education/산업-경로형-교육과정/": {
+      "views": 1
+    },
+    "/education/성과관리/": {
       "views": 1
     },
     "/education/성과평가/": {
@@ -771,20 +768,29 @@
     "/education/연계투자/": {
       "views": 1
     },
-    "/education/전문대학혁신지원사업/": {
+    "/education/지역특화형-비자/": {
+      "views": 1
+    },
+    "/education/직무-한국어/": {
       "views": 1
     },
     "/education/특성화-인센티브/": {
       "views": 1
     },
-    "/education/해외인재/": {
+    "/education/학생성공/": {
       "views": 1
+    },
+    "/education/해외인재/": {
+      "views": 2
+    },
+    "/education/현장실습/": {
+      "views": 2
     },
     "/fc2648bc-471a-4060-838f-fc23ec3c71cb/": {
       "views": 2
     },
     "/g7-gx-industry-axis/": {
-      "views": 2
+      "views": 1
     },
     "/graduate-pathway-tracking/": {
       "views": 1
@@ -796,6 +802,9 @@
       "views": 1
     },
     "/gyeonggi-rise/": {
+      "views": 1
+    },
+    "/investing/": {
       "views": 1
     },
     "/investing/2026-02-05/": {
@@ -862,9 +871,6 @@
       "views": 1
     },
     "/investing/2026-07-21-korea/": {
-      "views": 1
-    },
-    "/investing/2026-10-29-us/": {
       "views": 1
     },
     "/investing/2026-11-11-korea/": {
@@ -954,32 +960,59 @@
     "/investing/2026-12-03-korea/": {
       "views": 1
     },
+    "/investing/2026-12-03-us/": {
+      "views": 1
+    },
     "/investing/2026-12-04-korea/": {
       "views": 1
     },
     "/investing/2026-12-04-us/": {
       "views": 1
     },
-    "/investing/2026-12-11-korea/": {
+    "/investing/2026-12-07-korea/": {
       "views": 1
+    },
+    "/investing/2026-12-08-korea/": {
+      "views": 1
+    },
+    "/investing/2026-12-08-us/": {
+      "views": 1
+    },
+    "/investing/2026-12-09-us/": {
+      "views": 1
+    },
+    "/investing/2026-12-11-korea/": {
+      "views": 2
     },
     "/investing/2026-12-11-us/": {
       "views": 2
     },
+    "/investing/2026-12-14-us/": {
+      "views": 1
+    },
+    "/investing/2026-12-15-korea/": {
+      "views": 1
+    },
     "/investing/2026-12-15-us/": {
-      "views": 2
+      "views": 3
     },
     "/investing/2026-12-16-korea/": {
       "views": 2
     },
+    "/investing/2026-12-16-us/": {
+      "views": 1
+    },
     "/investing/2026-12-17-korea/": {
+      "views": 1
+    },
+    "/investing/2026-12-17-us/": {
       "views": 1
     },
     "/investing/2026-12-18-us/": {
       "views": 1
     },
     "/investing/2026-12-21-korea/": {
-      "views": 1
+      "views": 2
     },
     "/investing/2026-12-21-us/": {
       "views": 2
@@ -988,6 +1021,9 @@
       "views": 1
     },
     "/investing/2026-12-22-us/": {
+      "views": 2
+    },
+    "/investing/2026-12-23-korea/": {
       "views": 1
     },
     "/investing/2026-12-23-us/": {
@@ -1095,16 +1131,10 @@
     "/running/2026-05-31-trail-running-training-log/": {
       "views": 1
     },
-    "/running/2026-06-07-trail-running-training-log/": {
-      "views": 1
-    },
     "/running/2026-06-12-trail-running-training-log/": {
       "views": 1
     },
     "/running/2026-06-17-transjeju-60k-gpx-analysis/": {
-      "views": 1
-    },
-    "/running/2026-06-17-transjeju-60k-training-plan/": {
       "views": 1
     },
     "/running/러닝-훈련-로그/": {
@@ -1114,7 +1144,7 @@
       "views": 1
     },
     "/tags/": {
-      "views": 4
+      "views": 3
     },
     "/tags/5극3특/": {
       "views": 1
@@ -1135,7 +1165,7 @@
       "views": 1
     },
     "/tags/ai/": {
-      "views": 2
+      "views": 1
     },
     "/tags/ai거버넌스/": {
       "views": 1
@@ -1203,9 +1233,6 @@
     "/tags/conference/": {
       "views": 1
     },
-    "/tags/csi300/": {
-      "views": 2
-    },
     "/tags/cursor/": {
       "views": 2
     },
@@ -1213,7 +1240,7 @@
       "views": 1
     },
     "/tags/dev/": {
-      "views": 2
+      "views": 1
     },
     "/tags/digitalgarden/": {
       "views": 1
@@ -1285,12 +1312,9 @@
       "views": 1
     },
     "/tags/가야대/": {
-      "views": 2
-    },
-    "/tags/강원대학교/": {
       "views": 1
     },
-    "/tags/개념노트/": {
+    "/tags/강원대학교/": {
       "views": 1
     },
     "/tags/거버넌스/": {
